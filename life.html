@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-zh="欢迎登机 · 环球航班">Welcome Aboard · Around the World</title>
+<meta name="description" content="Welcome aboard. An aviation enthusiast’s flight log, travel photography and hopes for AI.">
+<meta name="theme-color" content="#081429">
+<link rel="canonical" href="https://hugoxk.github.io/life.html">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="css/leaflet.css">
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/main.css?v=9">
+<link rel="stylesheet" href="css/modes.css?v=2">
+<link rel="stylesheet" href="css/life.css?v=6">
+</head>
+<body>
+<a class="skip-link" href="#travel" data-zh="跳到旅行地图">Skip to travel map</a>
+<header class="sky">
+  <div class="panorama" aria-hidden="true"></div>
+  <div class="mode-bar">
+      <nav class="modes" aria-label="Profile / 主页模式"><a href="index.html" data-zh="学术">Academic</a><a href="life.html" data-zh="生活" aria-current="page">Life</a></nav>
+      <div class="lang-switch" role="group" aria-label="Language / 语言">
+              <button type="button" data-lang="en">EN</button>
+              <button type="button" data-lang="zh">中文</button>
+            </div>
+
+    </div>
+  <div class="deck">
+    <div class="intro">
+      <span class="code">BOARDING PASS &nbsp; / &nbsp; SEAT 01A</span>
+      <h1 data-zh="欢迎登机">Welcome<br><em>aboard.</em></h1>
+      <p data-zh="各位旅客，欢迎登机。今天的航程有点长，我想用一辈子的时间，慢慢飞遍世界。">Welcome aboard. We’re in for a long flight. I plan to spend a lifetime making my way around the world.</p>
+      <p data-zh="我是个飞友。要是你也喜欢听发动机起转的声音，靠窗的位置，留给你。">I’m an aviation enthusiast. If you love the sound of engines spooling up too, I’ve saved you the window seat.</p>
+    </div>
+    <div class="instruments">
+      <nav aria-label="Explore / 探索">
+        <a href="#travel" data-zh="旅行地图">Travel map</a>
+        <a href="#gallery" data-zh="相册">Photos</a>
+        <a href="#good">AI for Good</a>
+      </nav>
+      <button id="night" type="button" aria-pressed="false" aria-label="Night flight" data-zh-aria-label="夜航模式"><span class="moon" aria-hidden="true"></span><span class="to-night" data-zh="夜航">Night flight</span><span class="to-day" data-zh="晨航">Dawn flight</span></button>
+    </div>
+  </div>
+</header>
+<div class="wrapper"><main>
+    <section class="section" id="travel">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" data-zh="旅行足迹">My travel map</h2>
+          <p class="section-kicker" data-zh="离地，收起落架。再过几分钟，熟悉的街道就变成了地图上的线。">Wheels up, gear tucked away. Within minutes, familiar streets become lines on a map.</p>
+        </div>
+        <div class="travel-live">
+          <span id="travel-updated" hidden></span>
+          <button id="travel-refresh" class="icon-btn" type="button" aria-label="Refresh travel data" data-zh-aria-label="刷新旅行数据" title="Refresh / 刷新">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="travel-stats">
+        <div class="travel-stat"><b id="visited-count">0</b><span data-zh="已到访">Visited</span></div>
+        <div class="travel-stat"><b id="planned-count">0</b><span data-zh="计划中">Planned</span></div>
+        <div class="travel-stat"><b id="travel-progress-pct">0%</b><span data-zh="世界进度">World</span></div>
+        <div class="travel-stat"><b id="total-count">0</b><span data-zh="国家和地区">Countries &amp; regions</span></div>
+      </div>
+      <div class="travel-progress">
+        <div class="progress-track"><div class="progress-fill" id="travel-progress-fill"></div></div>
+        <span class="progress-label" id="travel-progress-label"></span>
+      </div>
+
+      <div class="travel-map-wrap">
+        <div id="travel-map" role="region" aria-label="World map of visited countries / 已到访国家世界地图"></div>
+        <div class="map-legend" aria-hidden="true">
+          <span><i class="legend-chip visited"></i><span data-zh="已到访">Visited</span></span>
+          <span><i class="legend-chip planned"></i><span data-zh="计划中">Planned</span></span>
+          <span><i class="legend-chip not-yet"></i><span data-zh="未到访">Not yet</span></span>
+        </div>
+        <p class="map-hint" data-zh="点击国家查看详情，滚轮缩放已关闭。">Click a country to focus it. Scroll-wheel zoom is off by default.</p>
+      </div>
+
+      <noscript><p class="muted">Enable JavaScript to load the map and gallery.</p></noscript>
+    </section>
+    <section class="section" id="gallery">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title" data-zh="旅行明信片">Postcards</h2>
+          <p class="section-kicker" data-zh="旅途中拍下的一些瞬间。">A few moments from my travels.</p>
+        </div>
+        <div class="gallery-meta"><span id="gallery-count">0</span> <span data-zh="张照片">photos</span> <span id="gallery-updated" hidden></span></div>
+      </div>
+      <div id="gallery-filters" class="filter-chips" role="group" aria-label="Filter photos by year" hidden></div>
+      <div class="gallery-grid" id="gallery-grid" tabindex="-1">
+        <p class="gallery-empty" data-zh="照片正在整理中，稍后再来看看。">Photos are being curated. Check back soon.</p>
+      </div>
+      <nav id="gallery-pages" aria-label="Photo pages" data-zh-aria-label="相册分页" hidden>
+        <button type="button" id="photos-prev" data-zh="← 上一页">← Previous</button>
+        <span id="photos-status" aria-live="polite"></span>
+        <button type="button" id="photos-next" data-zh="下一页 →">Next →</button>
+      </nav>
+    </section>
+    <section class="section" id="aerion" aria-labelledby="aerion-title">
+      <div class="logbook">
+        <div class="code">FLIGHT LOG &nbsp; / &nbsp; 01A</div>
+        <h2 id="aerion-title">Aerion</h2>
+        <a href="https://github.com/HugoXK/aerion">GitHub ↗</a>
+      </div>
+      <div class="log-entry">
+        <p data-zh="有时我会好奇，今天在廊桥尽头等我的这架飞机，以前是不是也载过我？">Sometimes I wonder whether the aircraft waiting at the end of the jet bridge has flown me somewhere before.</p>
+        <p data-zh="我为此做了 Aerion，一本给飞友的飞行日志。把航班、航线和飞机注册号记下来，隔几年再翻开，也许会发现自己在两座不同的机场，遇见过同一架飞机。">That’s why I’m building Aerion, a flight log for aviation enthusiasts. Record the route, flight and aircraft registration. Years later, you might find you’ve met the same plane at two different airports.</p>
+        <div class="destination"><span data-zh="在线版筹备中">Web edition in development</span> <code>aerion.hugoxk.online</code></div>
+      </div>
+    </section>
+    <section id="good" class="section">
+      <div class="code">AI FOR GOOD</div>
+      <h2 data-zh="用你喜欢的方式，&lt;br&gt;度过一生。">A life spent<br><em>the way you like.</em></h2>
+      <p data-zh="作为飞友，我很喜欢看航线图。两个城市之间，细细一条弧线。手指一划，几千公里就过去了。">I love looking at route maps. A fine arc connects two cities, and with a sweep of a finger I’ve covered thousands of kilometres.</p>
+      <p data-zh='我想起了<a href="https://www.itv.com/news/calendar/2026-11-02/adventurer-arrives-back-in-home-city-after-28-year-walk-round-the-world">卡尔·布什比</a>走过的那条路。1998 年，他从智利南端出发，推着一辆小车，一路往家走。2026 年 11 月，他终于回到英国赫尔。出发时他二十八岁，走完这将近五万公里，又用了二十八年。'>Consider the route <a href="https://www.itv.com/news/calendar/2026-11-02/adventurer-arrives-back-in-home-city-after-28-year-walk-round-the-world">Karl Bushby</a> took. In 1998, he set out from the southern tip of Chile, pushing a cart with his belongings. Nearly 50,000 kilometres later, in November 2026, he walked into his hometown of Hull, England. He was 28 when he left. Getting home took another 28 years.</p>
+      <p data-zh="听到这个故事，我的第一反应竟然是，要是坐飞机，怎么转机最快？">My first instinct, of all things, was to work out the fastest flight connections.</p>
+      <p class="essay-turn" data-zh="想了想才明白，我顺手替他省掉的，恰好是他选择的人生。">It took me a moment to realize that the years I’d so helpfully saved him were the very life he’d chosen.</p>
+      <p data-zh="做 AI 的人，很习惯用「省下了多少时间」来衡量一项工作的价值。我也一样。只是后来，我越来越在意另一个问题：省下来的时间，最后归了谁？">Like many people who work in AI, I often measure the value of what I build in hours saved. I’ve come to care just as much about another question. Who gets to keep those hours?</p>
+      <p data-zh="假如一份原本要做到深夜的工作，傍晚就能完成，空出来的几个小时，足够再做一份。也足够陪家人慢慢吃完一顿饭，饭后一起走一走，听他们把今天的事从头讲到尾。">If a job that used to take until midnight is done by six, there’s time to take on another one. There’s also time for a long dinner with family and a walk afterwards, listening to the whole story of someone’s day.</p>
+      <p data-zh="我喜欢解决难题，也珍惜做成一件事的成就感。可我和老朋友散步，谁也不会在分别时问，今天这几个小时，我们究竟完成了什么。">I love solving a hard problem and the satisfaction of seeing a project through. But when an old friend and I part ways after a long walk, it would never occur to either of us to ask what we’d accomplished.</p>
+      <p data-zh="我希望 AI 能让更多人有余地，去过自己真正喜欢的生活。对我来说，是有时间锻炼，有体力走远路，有朋友可以随时约出来，也有耐心听家人再讲一遍早已听过的故事。">I hope AI gives more people room to live as they choose. For me that means time to train, the strength to go far, friends I can call on a whim, and the patience to hear a family story I already know by heart.</p>
+      <p data-zh="我依然想用一辈子飞遍世界。也愿许多年后，回望这一生，和万里山河一同浮现在眼前的，还有那些与所爱之人相伴、哪儿也没去的寻常日子。">I still want to spend a lifetime flying around the world. When I look back, I hope I remember the ordinary days spent going nowhere with the people I love as vividly as I remember the world from above.</p>
+      <a class="film-credit" href="https://weixin.qq.com/sph/AwpGNjZ62M" data-zh="灵感来自这段视频 ↗">The video that inspired this note ↗</a>
+      <p class="closing" data-zh="感谢搭乘。&lt;br&gt;愿每一趟航班都平安起落，愿每一个叮嘱「到了告诉我」的人，都能等到那句「我到了」。">Thank you for flying with me.<br>May every flight take off and land safely, and may everyone who says “Let me know when you get there” hear back, “I made it.”</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 Ke Xu <span class="sep">·</span> <a href="https://hugoxk.online">HUGOXK LAB</a> <span class="sep">·</span> <a href="blog.html" data-zh="博客">Blog</a> <span class="sep">·</span> <a href="https://github.com/HugoXK/hugoxk.github.io">Source</a></div>
+      <div class="footer-note" data-zh="期待下次与你同航。">Until our next flight.</div>
+    </div>
+  </footer>
+</div>
+
+<button id="back-to-top" type="button" aria-label="Back to top / 回到顶部" title="Back to top / 回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<script src="js/site-config.js?v=10"></script>
+<script src="js/countries-list.js?v=10"></script>
+<script src="js/i18n.js?v=8"></script>
+<script src="js/travel.js?v=10"></script>
+<script src="js/gallery-previews.js?v=1"></script>
+<script src="js/gallery.js?v=11"></script>
+<script src="js/ui.js?v=8"></script>
+<script src="js/sky.js?v=2"></script>
+</body>
+</html>

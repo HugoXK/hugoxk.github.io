@@ -6,7 +6,9 @@
 (function () {
   "use strict";
 
+  var PAGE_SIZE = 6;
   var state = {
+    page: 0,
     items: [],
     filtered: [],
     year: "all",
@@ -26,6 +28,7 @@
   function resolveAsset(path) {
     if (!path) { return ""; }
     if (/^https?:\/\//i.test(path)) { return path; }
+    if (location.protocol === "file:") { return path.replace(/^\//, ""); }
     var base = (cfg().assetBase || "").replace(/\/$/, "");
     return base + (path.charAt(0) === "/" ? path : "/" + path);
   }
@@ -57,6 +60,7 @@
   }
 
   function fetchRemote() {
+    if (location.protocol === "file:") { return Promise.resolve(GALLERY_SNAPSHOT); }
     var url = cfg().portfolioUrl;
     if (!url || typeof fetch !== "function") { return Promise.reject(new Error("no endpoint")); }
     var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
@@ -112,7 +116,45 @@
     });
   }
 
+  function photoSource(img, item, full) {
+    var fallback = resolveAsset(full ? item.file || item.thumb : item.thumb || item.file);
+    var variants = (window.galleryPreviews || {})[item.file];
+    img.decoding = "async";
+    if (!full) { img.loading = "lazy"; }
+    if (variants && variants.length) {
+      var sizes = full ? variants : variants.slice(0, 2);
+      img.sizes = full ? "92vw" : "(max-width: 670px) 94vw, (max-width: 1180px) 47vw, 554px";
+      img.onerror = function () {
+        img.onerror = null;
+        img.removeAttribute("srcset");
+        img.src = fallback;
+      };
+      img.srcset = sizes.map(function (v) { return resolveAsset(v.src) + " " + v.size + "w"; }).join(", ");
+      img.src = resolveAsset(sizes[sizes.length - 1].src);
+    } else {
+      img.src = fallback;
+    }
+  }
+
+  function renderPages() {
+    var pages = Math.ceil(state.filtered.length / PAGE_SIZE);
+    var bar = document.getElementById("gallery-pages");
+    bar.hidden = pages < 2;
+    document.getElementById("photos-prev").disabled = state.page === 0;
+    document.getElementById("photos-next").disabled = state.page + 1 >= pages;
+    document.getElementById("photos-status").textContent = pages ? (state.page + 1) + " / " + pages : "";
+  }
+
+  function changePage(page) {
+    if (page < 0 || page * PAGE_SIZE >= state.filtered.length) { return; }
+    state.page = page;
+    renderGrid();
+    document.getElementById("gallery-grid").focus({ preventScroll: true });
+    document.getElementById("gallery").scrollIntoView({ block: "start", behavior: "instant" });
+  }
+
   function renderGrid() {
+    renderPages();
     var grid = document.getElementById("gallery-grid");
     if (!grid) { return; }
     grid.innerHTML = "";
@@ -123,7 +165,9 @@
       grid.appendChild(empty);
       return;
     }
-    state.filtered.forEach(function (item, index) {
+    var start = state.page * PAGE_SIZE;
+    state.filtered.slice(start, start + PAGE_SIZE).forEach(function (item, offset) {
+      var index = start + offset;
       var fig = document.createElement("figure");
       fig.className = "gallery-item";
       fig.setAttribute("data-index", String(index));
@@ -134,10 +178,9 @@
       button.setAttribute("aria-label", (currentLang() === "zh" ? "查看大图：" : "Open photo: ") + itemTitle(item));
 
       var img = document.createElement("img");
-      img.src = resolveAsset(item.thumb || item.file);
+      photoSource(img, item, false);
       img.alt = itemTitle(item);
-      img.loading = "lazy";
-      img.decoding = "async";
+
       if (item.width) { img.width = item.width; }
       if (item.height) { img.height = item.height; }
       button.appendChild(img);
@@ -169,16 +212,8 @@
     renderFilters();
     renderGrid();
     var count = document.getElementById("gallery-count");
-    if (count) { count.textContent = state.items.length; }
-    var updated = document.getElementById("gallery-updated");
-    if (updated) {
-      if (state.updatedAt) {
-        var d = new Date(state.updatedAt);
-        updated.textContent = isNaN(d.getTime()) ? state.updatedAt : d.toLocaleDateString(currentLang() === "zh" ? "zh-CN" : "en-GB", { year: "numeric", month: "short", day: "numeric" });
-      } else {
-        updated.textContent = currentLang() === "zh" ? "本地" : "local";
-      }
-    }
+    if (count) { count.textContent = state.filtered.length; }
+    cfg().showDate("gallery-updated", state.updatedAt);
   }
 
   function openLightbox(index) {
@@ -196,7 +231,7 @@
     stage.className = "lightbox-stage";
 
     var img = document.createElement("img");
-    img.src = resolveAsset(item.file || item.thumb);
+    photoSource(img, item, true);
     img.alt = itemTitle(item);
     stage.appendChild(img);
 
@@ -232,6 +267,14 @@
     var counter = document.createElement("small");
     counter.textContent = (index + 1) + " / " + state.filtered.length;
     footer.appendChild(counter);
+    if (item.file) {
+      var original = document.createElement("a");
+      original.href = resolveAsset(item.file);
+      original.target = "_blank";
+      original.rel = "noopener";
+      original.textContent = currentLang() === "zh" ? "查看原图 ↗" : "Original ↗";
+      footer.appendChild(original);
+    }
 
     overlay.appendChild(close);
     overlay.appendChild(prev);
@@ -242,10 +285,16 @@
     document.body.classList.add("lightbox-open");
     close.focus();
 
-    function closeBox() {
+    function closeBox(moving) {
       document.removeEventListener("keydown", onKey);
       if (overlay.parentNode) { overlay.parentNode.removeChild(overlay); }
       document.body.classList.remove("lightbox-open");
+      if (moving === true) { return; }
+      var page = Math.floor(index / PAGE_SIZE);
+      if (page !== state.page) {
+        state.page = page;
+        renderGrid();
+      }
       var trigger = document.querySelector('.gallery-item[data-index="' + index + '"] .gallery-open');
       if (trigger) { trigger.focus(); }
       state.lightboxIndex = -1;
@@ -254,7 +303,7 @@
       var target = state.lightboxIndex + delta;
       if (target < 0) { target = state.filtered.length - 1; }
       if (target >= state.filtered.length) { target = 0; }
-      closeBox();
+      closeBox(true);
       openLightbox(target);
     }
     function onKey(ev) {
@@ -277,6 +326,8 @@
   }
 
   function bindUi() {
+    document.getElementById("photos-prev").onclick = function () { changePage(state.page - 1); };
+    document.getElementById("photos-next").onclick = function () { changePage(state.page + 1); };
     var grid = document.getElementById("gallery-grid");
     if (grid) {
       grid.addEventListener("click", function (e) {
@@ -292,6 +343,7 @@
       filters.addEventListener("click", function (e) {
         var btn = e.target.closest("[data-gallery-year]");
         if (!btn) { return; }
+        state.page = 0;
         state.year = btn.getAttribute("data-gallery-year");
         renderAll();
       });

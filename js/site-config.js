@@ -9,3 +9,13 @@ window.HUGOXK_SITE = {
   assetBase: "",
   adminUrl: "https://portal.hugoxk.online/admin"
 };
+
+window.HUGOXK_SITE.showDate = function (id, timestamp) {
+  const el = document.getElementById(id);
+  const date = new Date(timestamp);
+  el.hidden = !timestamp || isNaN(date.getTime());
+  if (el.hidden) return;
+  const zh = document.documentElement.lang === "zh";
+  el.textContent = (zh ? "更新于 " : "Updated ") + date.toLocaleDateString(
+    zh ? "zh-CN" : "en-GB", { year: "numeric", month: "short", day: "numeric" });
+};

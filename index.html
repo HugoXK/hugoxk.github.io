@@ -1,18 +1,17 @@
-<!-- Version:5.1.0 Modify Date:2026-10-28 -->
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title data-zh="许可的个人主页">Ke Xu's Homepage</title>
+<title data-zh="许可 · 学术主页">Ke Xu · Academic Profile</title>
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#f4f1ea" />
-<meta name="description" content="Ke Xu — Algorithm Engineer II at Huawei 2012 Laboratory. RLHF infrastructure, agent systems, and recursive self-improvement (RSI)." />
+<meta name="description" content="Ke Xu — Algorithm Engineer II at Huawei 2012 Laboratory. Recursive self-improvement (RSI) in AI agents and their applications in software engineering and scientific discovery." />
 <link rel="canonical" href="https://hugoxk.github.io/" />
 
 <meta property="og:site_name" content="Ke Xu" />
 <meta property="og:title" content="Ke Xu" />
-<meta property="og:description" content="Algorithm Engineer II at Huawei 2012 Laboratory. RLHF infrastructure, agent systems, and recursive self-improvement (RSI)." />
+<meta property="og:description" content="Algorithm Engineer II at Huawei 2012 Laboratory. Recursive self-improvement (RSI) in AI agents and their applications in software engineering and scientific discovery." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://hugoxk.github.io/" />
 <meta property="og:image" content="https://hugoxk.github.io/og-image.png" />
@@ -22,7 +21,7 @@
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Ke Xu" />
-<meta name="twitter:description" content="Algorithm Engineer II at Huawei 2012 Laboratory. RLHF infrastructure, agent systems, and recursive self-improvement (RSI)." />
+<meta name="twitter:description" content="Algorithm Engineer II at Huawei 2012 Laboratory. Recursive self-improvement (RSI) in AI agents and their applications in software engineering and scientific discovery." />
 <meta name="twitter:image" content="https://hugoxk.github.io/og-image.png" />
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -30,11 +29,20 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 
-<link rel="stylesheet" href="css/leaflet.css" />
+<link rel="stylesheet" href="css/modes.css?v=2" />
 <link rel="stylesheet" href="css/normalize.css" />
-<link rel="stylesheet" href="css/main.css?v=8" />
+<link rel="stylesheet" href="css/main.css?v=9" />
+<link rel="stylesheet" href="css/academic.css?v=3" />
 
 <script>
+function redirectLifeSection() {
+  if (["#travel", "#gallery"].includes(location.hash)) {
+    location.replace("life.html" + location.search + location.hash);
+  }
+}
+window.addEventListener("hashchange", redirectLifeSection);
+redirectLifeSection();
+
 (function () {
   try {
     var t = localStorage.getItem("theme");
@@ -69,13 +77,26 @@
 </script>
 </head>
 
-<body>
+<body class="academic">
 <a class="skip-link" href="#about" data-zh="跳到主要内容">Skip to content</a>
 <div id="scroll-progress" aria-hidden="true"></div>
 
+<div class="mode-bar">
+    <nav class="modes" aria-label="Profile / 主页模式"><a href="index.html" data-zh="学术" aria-current="page">Academic</a><a href="life.html" data-zh="生活">Life</a></nav>
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh">中文</button>
+      </div>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </div>
+  </div>
 <div class="container wrapper">
   <header class="header">
-    <div class="header-glow" aria-hidden="true"></div>
+    <img class="agent-loop" src="agent-loop.svg" width="392" height="270" alt="" />
     <div class="header-layout">
       <picture class="avatar-wrap">
         <source srcset="profile-360.webp 360w, profile.webp 720w" sizes="(max-width: 640px) 112px, 148px" type="image/webp" />
@@ -84,24 +105,11 @@
       <div class="header-info">
         <div class="title-row">
           <div class="title-block">
-            <div class="eyebrow">Algorithms · Agents · RSI</div>
-            <h1 class="site-title">Ke Xu <img src="name.png" class="name_image" width="772" height="284" alt="许可" /></h1>
-          </div>
-          <div class="header-tools">
-            <div class="lang-switch" role="group" aria-label="Language / 语言">
-              <button type="button" data-lang="en">EN</button>
-              <button type="button" data-lang="zh">中文</button>
-            </div>
-            <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
-            </button>
+            <div class="eyebrow">Agent Systems &nbsp; / &nbsp; Reinforcement Learning</div>
+            <h1 class="site-title">Ke Xu <span class="native-name" lang="zh-Hans">许可</span></h1>
           </div>
         </div>
         <div class="position" data-zh="算法工程师 II · 华为 2012 实验室">Algorithm Engineer II · Huawei 2012 Laboratory</div>
-        <div class="header-meta">
-          <span class="status-pill"><span class="status-dot"></span><span data-zh="自主 Agent · 递归自我提升">Autonomous agents · RSI</span></span>
-        </div>
         <div class="contact-row">
           <span class="social-icons">
             <a href="https://github.com/HugoXK" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
@@ -109,7 +117,7 @@
             <a href="https://hugoxk.online" aria-label="HUGOXK LAB" title="HUGOXK LAB"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></a>
           </span>
           <a class="email" href="mailto:hugo2001xk@gmail.com">hugo2001xk@gmail.com</a>
-          <a class="btn-cv" href="cv.html" title="CV / Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span data-zh="CV / 简历">CV / Resume</span></a>
+          <a class="btn-cv" href="cv.html" title="CV / Resume"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span data-zh="简历">CV</span></a>
         </div>
       </div>
     </div>
@@ -117,13 +125,11 @@
 
   <nav class="nav-bar" aria-label="Section navigation">
     <a href="#about" data-zh="关于">About</a>
-    <a href="#news" data-zh="动态">News</a>
     <a href="#experience" data-zh="经历">Experience</a>
     <a href="#research" data-zh="科研">Research</a>
     <a href="#education" data-zh="教育">Education</a>
     <a href="#honors" data-zh="荣誉">Honors</a>
-    <a href="#travel" data-zh="旅行">Travel</a>
-    <a href="#gallery" data-zh="相册">Gallery</a>
+    <a href="#projects" data-zh="项目">Projects</a>
     <a href="blog.html" data-zh="博客">Blog</a>
     <a class="nav-external" href="https://hugoxk.online" rel="noopener">Lab ↗</a>
   </nav>
@@ -131,25 +137,10 @@
   <main>
     <section class="section" id="about">
       <h2 class="section-title" data-zh="关于">About</h2>
-      <p data-zh="我是许可，华为 2012 实验室算法工程师 II。入职后先做 RLHF 训练基础设施（在昇腾 NPU 集群上实现与调优 GRPO、DAPO），此后重心转向智能体系统：面向科学发现的多智能体调度，以及最近的递归自我提升（RSI）。">I am Ke Xu, an Algorithm Engineer II at Huawei 2012 Laboratory. I started with RLHF training infrastructure (GRPO and DAPO on Ascend NPU clusters), and my focus has since moved to agent systems: multi-agent scheduling for scientific discovery and, most recently, recursive self-improvement (RSI).</p>
-      <p data-zh='我在<a href="https://cse.ucsd.edu">加州大学圣地亚哥分校</a>（UCSD）计算机科学与工程系取得计算机科学硕士学位，方向为机器学习。'>I completed my M.S. in Computer Science at the <a href="https://cse.ucsd.edu">Computer Science and Engineering Department</a>, <a href="https://www.ucsd.edu">University of California San Diego</a> (UCSD), where my concentration was Machine Learning.</p>
-      <p data-zh='此前，我毕业于<a href="https://www.zju.edu.cn/english/">浙江大学</a>与<a href="https://illinois.edu">伊利诺伊大学厄巴纳-香槟分校</a>联合培养的双学位项目，主修电气工程、辅修计算机科学；本科期间，我是 <a href="https://engine.eng.ufl.edu">ENGINE</a>（Engineering National Graduate Institutional Name Exchange）成员，参与 <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1947135">美国国家科学基金会（NSF）1947135</a> 资助的 <a href="https://cs.illinois.edu/research/undergraduate-research">本科生科研计划（REU）</a>，导师为<a href="http://tonghanghang.org">童行行（Hanghang Tong）教授</a>。'>Prior to that, I graduated from a dual-degree program jointly held by <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> and the <a href="https://illinois.edu">University of Illinois at Urbana-Champaign</a>, with major in Electrical Engineering and minor in Computer Science, where I was a member of <a href="https://engine.eng.ufl.edu">Engineering National Graduate Institutional Name Exchange (ENGINE)</a>, a participant of <a href="https://cs.illinois.edu/research/undergraduate-research">Research Experiences for Undergraduate (REU)</a> supported by <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1947135">National Science Foundation (NSF) 1947135</a>, advised by <a href="http://tonghanghang.org">Prof. Hanghang Tong</a>.</p>
-      <p data-zh="求学期间，我曾在蚂蚁集团担任算法工程师实习生，从事大模型在安全与风控领域（如反洗钱 AML）的应用。">Previously, I was an Algorithm Engineer Intern at Ant Group, where I worked on the application of Large Language Models (LLM) in security and risk management domains such as Anti-Money Laundering (AML).</p>
-      <p class="interests" data-zh='<b>研究兴趣：</b>强化学习与智能体系统，尤其是递归自我提升（RSI）。'><b>Research Interests:</b> Reinforcement learning and agent systems, especially recursive self-improvement (RSI).</p>
-      <div class="tag-row" aria-label="Focus areas">
-        <span>RLHF</span><span>GRPO / DAPO</span><span>Multi-agent</span><span>RSI</span><span>Agent evaluation</span>
-      </div>
-    </section>
-
-    <section class="section" id="news">
-      <h2 class="section-title" data-zh="最新动态">Latest News</h2>
-      <ul class="news-list">
-        <li class="news-item"><span class="news-date" data-zh="2026">2026</span><span class="news-text" data-zh="获华为 2012 之星奖、昇腾基础软件 STDT 优秀项目交付奖。">Received the Huawei 2012 Star Award and the STDT Outstanding Project Delivery Award from Ascend Basic Software.</span></li>
-        <li class="news-item"><span class="news-date" data-zh="2025年5月">May 2025</span><span class="news-text" data-zh="加入华为 2012 实验室担任算法工程师 II，先做 RLHF 后训练，后转向智能体系统。">Joined Huawei 2012 Laboratory as an Algorithm Engineer II, first on RLHF post-training and later on agent systems.</span></li>
-        <li class="news-item"><span class="news-date" data-zh="2024年12月">Dec 2024</span><span class="news-text" data-zh="从加州大学圣地亚哥分校计算机科学专业硕士毕业，提前两个季度完成学业。">Graduated from UC San Diego with an M.S. in Computer Science, two quarters ahead of schedule.</span></li>
-        <li class="news-item"><span class="news-date" data-zh="2023年6月">Jun 2023</span><span class="news-text" data-zh="加入蚂蚁集团担任算法工程师实习生，从事大模型在反洗钱（AML）领域的应用。">Joined Ant Group as an Algorithm Engineer Intern, working on LLM applications for anti-money laundering (AML).</span></li>
-        <li class="news-item"><span class="news-date" data-zh="2023年4月">Apr 2023</span><span class="news-text" data-zh="获加州大学圣地亚哥分校计算机科学硕士项目录取。">Admitted to the M.S. program in Computer Science at UC San Diego.</span></li>
-      </ul>
+      <p data-zh="我在华为 2012 实验室研究智能体的递归自我改进（RSI）及其在软件开发和科学发现中的应用。我设计的算法让智能体从以往的尝试中学习，改进下一轮搜索和验证方案的方式。">At Huawei 2012 Laboratory, I work on recursive self-improvement (RSI) in AI agents for software engineering and scientific discovery. I design algorithms that help agents learn from earlier attempts and refine how they search for and test solutions.</p>
+      <p data-zh="我最期待 AI 带给研发团队的变化，是让一个好想法更快得到验证。把复现问题、运行测试和比较实验结果交给智能体，工程师和研究者就有更多时间判断下一步往哪里走，也有机会重新尝试那些曾因成本太高而搁置的方案。我认同 AI for Good 的理念，希望让资源有限的团队也有机会验证大胆的想法。">What excites me most about AI is how quickly a team can put an idea to the test. When agents reproduce bugs, run tests and compare experimental results, engineers and researchers have time to explore one more hypothesis, even one they’d previously set aside as too costly to try. I believe in AI for Good, and I want teams with limited resources to have that same freedom to experiment.</p>
+      <p data-zh='我在<a href="https://cse.ucsd.edu">加州大学圣地亚哥分校</a>获得计算机科学硕士学位，方向为机器学习。本科就读于<a href="https://www.zju.edu.cn/english/">浙江大学</a>与<a href="https://illinois.edu">伊利诺伊大学厄巴纳–香槟分校</a>的双学位项目，主修电气工程，辅修计算机科学。'>I earned an M.S. in Computer Science at <a href="https://cse.ucsd.edu">UC San Diego</a>, and studied electrical engineering and computer science in the dual-degree program at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> and the <a href="https://illinois.edu">University of Illinois Urbana-Champaign</a>.</p>
+      <p data-zh='我在 <a href="https://hugoxk.online">HUGOXK LAB</a> 记录自己参与和维护的开源项目，提供技术文档与在线演示。'>I maintain <a href="https://hugoxk.online">HUGOXK LAB</a>, where I share technical notes and live demos of open source projects I build or contribute to.</p>
     </section>
 
     <section class="section" id="experience">
@@ -157,50 +148,52 @@
 
       <div class="job">
         <div class="job-head">
-          <span class="job-role" data-zh="算法工程师 II">Algorithm Engineer II</span>
+          <div class="job-identity"><h3 class="job-org" data-zh="华为 2012 实验室">Huawei 2012 Laboratory</h3><span class="job-role" data-zh="算法工程师 II">Algorithm Engineer II</span></div>
           <span class="job-date" data-zh="2025年5月 – 至今">May 2025 – Present</span>
         </div>
-        <div class="job-org" data-zh="华为 2012 实验室">Huawei 2012 Laboratory</div>
-        <div class="job-project" data-zh="大规模 RLHF 训练">Large-Scale RLHF Training</div>
-        <ul>
-          <li data-zh="在昇腾 NPU 集群上实现 GRPO、DAPO 算法的核心模块，用于大规模 RLHF 训练。">Implemented core modules of the GRPO and DAPO algorithms for large-scale RLHF training on Ascend NPU clusters.</li>
-          <li data-zh="负责大模型的 GRPO 训练与调优，包括针对长思维链样本的动态序列打包，以及大规模集群上的稳定性验证。">Responsible for GRPO training and tuning of large models, including dynamic sequence packing for long chain-of-thought samples and stability validation at cluster scale.</li>
-        </ul>
-        <div class="job-project" data-zh="面向科学发现的智能体系统">Agent System for Scientific Discovery</div>
-        <ul>
-          <li data-zh="参与科学发现智能体框架的架构设计与核心开发；实现其基于 DAG 的可插拔多智能体调度器，节点类型与依赖关系均可配置。">Participated in the architecture design and core development of a scientific-discovery agent framework; built its pluggable DAG-based multi-agent scheduler with configurable node types and dependencies.</li>
-          <li data-zh="在框架内构建 RSI 闭环：智能体在任务数据集上通过 rollout、失败驱动的技能归纳与 top-K frontier 选择，持续演进自己的技能库；遵循严格的 train/validation/test 划分纪律，演进出的技能库全部版本化、可审计。">Building the RSI loop into the framework: agents evolve their own skill libraries on task datasets through rollout, failure-driven skill induction, and top-K frontier selection, under strict train/validation/test discipline; every evolved library is versioned and auditable.</li>
-          <li data-zh="探索开放式演进：在树搜索之外引入岛屿种群与 MAP-Elites 质量多样性档案；下一步是自生成评估任务，让智能体自主规划自身的改进课程。">Exploring open-ended evolution, with island populations and MAP-Elites quality-diversity archives alongside tree search; next, self-generated evaluation tasks so agents can drive their own curriculum.</li>
-        </ul>
-        <div class="job-project" data-zh="开源 RSI · AgentDescent / FlyBot">Open Source RSI · AgentDescent / FlyBot</div>
-        <ul>
-          <li data-zh="AgentDescent 的核心贡献者：把 prompt、skill 与代码视为可版本化 artifact，在 held-out 任务上评估候选 diff，只提交有证据的改动；参与冲突合并、验收 gate、RSI 指标与可审计技能库。">Core contributor to AgentDescent, a parallel, asynchronous self-evolution framework: prompts, skills, and code are versioned artifacts; candidate diffs are evaluated on held-out tasks and only evidence-backed changes are committed. Work spans conflict-aware merging, acceptance gates, RSI metrics, and auditable skill libraries.</li>
-          <li data-zh="把自进化看成分布式训练：artifact 是参数，diff 是梯度，合并是优化器步；关注并行 worker 之间冲突编辑的融合与可复现的 held-out 证据。">Treats self-evolution as distributed training: artifacts are parameters, diffs are gradients, and merging is the optimizer step; focuses on fusing conflicting edits from parallel workers and reproducible held-out evidence.</li>
-          <li data-zh="FlyBot 的贡献者：一组按角色分工的 Bot 以树状结构拆解工程任务，交付经过风险分级的 CI、review 与 merge queue；它是 AgentDescent 这套 RSI 框架在持续交付场景中的长期运行软件。">Contributor to FlyBot, RSI-oriented agent software: role-scoped bots split engineering work down a tree, with delivery gated by risk-tiered CI, review, and a merge queue. It is the long-lived software counterpart to the AgentDescent RSI framework.</li>
-        </ul>
-        <div class="research-links"><a href="https://github.com/Birfy/agentdescent">AgentDescent ↗</a><a href="https://github.com/ThinkFlowLab/FlyBot">FlyBot ↗</a></div>
+        <p class="job-scope" data-zh="AgentDescent、FlyBot 和 LaunchPad 核心贡献者。">Core contributor to AgentDescent, FlyBot and LaunchPad.</p>
+        <dl class="work-list">
+          <div class="work-line">
+            <dt><a href="https://github.com/ThinkFlowLab/agentdescent">AgentDescent</a><span data-zh="智能体自我改进">Recursive self-improvement</span></dt>
+            <dd data-zh="负责智能体演化搜索策略研发。利用历史评测结果动态分配推理预算，筛选和融合对提示词、技能与代码的修改，并验证搜索策略能否迁移到新任务。">Designed adaptive search algorithms that use prior evaluations to allocate inference budgets across changes to prompts, skills and code. Tested whether the learned strategies transfer to unseen tasks.</dd>
+          </div>
+          <div class="work-line">
+            <dt><a href="https://github.com/openJiuwen-ai/sciencediscovery">ScienceDiscovery</a><span data-zh="科学发现">Scientific discovery</span></dt>
+            <dd data-zh="负责 ScienceDiscovery 的 RSI 模块，结合树搜索和进化算法，让智能体根据实验结果改进下一轮方案。优化 ScienceAgent 的实验调度和故障恢复。">Led development of the RSI module, combining tree search and evolutionary algorithms to refine solutions based on experimental results. Improved scheduling and failure recovery in ScienceAgent.</dd>
+          </div>
+          <div class="work-line">
+            <dt><a href="https://github.com/HugoXK/FlyBot/tree/flybot-v1.0-final">FlyBot</a><span data-zh="多智能体运行时">Multi-agent runtime</span></dt>
+            <dd data-zh="构建统一的模型调用接口，管理插件授权、模型路由与调用额度。扩展跨会话记忆检索，用 OpenTelemetry 追踪智能体决策与工具调用。">Built a shared interface for model routing, plugin permissions and usage limits. Extended memory retrieval across sessions and traced agent and tool calls with OpenTelemetry.</dd>
+          </div>
+          <div class="work-line">
+            <dt><a href="https://github.com/ThinkFlowLab/LaunchPad/">LaunchPad</a><span data-zh="软件开发自动化">Engineering automation</span></dt>
+            <dd data-zh="改进 GitHub 开发任务的调度、执行预算与中断恢复机制。完善飞书群聊集成和断线重连，支持团队在群里发起并跟进 Issue 和 PR 相关任务。">Improved scheduling, execution limits and recovery for coding agents handling GitHub issues and pull requests. Extended Feishu integration so teams can start and track tasks in group chats.</dd>
+          </div>
+          <div class="work-line">
+            <dt>MindSpore RLHF<span data-zh="大模型强化学习">LLM training</span></dt>
+            <dd data-zh="优化 75B 模型在昇腾集群上的 GRPO 训练，通过动态组批平衡最长 32K token 的推理样本负载。搭建自动评测流程，模型在 50 步训练后 AIME 2024 成绩提升 2 分。">Optimized GRPO training for a 75B model on Ascend clusters, dynamically batching sequences of up to 32K tokens. Built an evaluation pipeline that measured a two-point gain on AIME 2024 after 50 training steps.</dd>
+          </div>
+        </dl>
       </div>
 
       <div class="job">
         <div class="job-head">
-          <span class="job-role" data-zh="算法工程师实习生">Algorithm Engineer Intern</span>
+          <div class="job-identity"><h3 class="job-org" data-zh="蚂蚁集团">Ant Group</h3><span class="job-role" data-zh="算法工程师实习生">Algorithm Engineer Intern</span></div>
           <span class="job-date" data-zh="2023年6月 – 9月">Jun 2023 – Sep 2023</span>
         </div>
-        <div class="job-org" data-zh="蚂蚁集团">Ant Group</div>
         <ul>
-          <li data-zh="基于 AntGLM 与 LangChain 构建金融领域智能体原型：ReAct 风格推理、BM25 与向量检索混合的多路 RAG、多轮工具调用。">Built a financial agent prototype on AntGLM and LangChain: ReAct-style reasoning, hybrid BM25/embedding retrieval, and multi-turn tool calling.</li>
-          <li data-zh="用 LoRA 微调 AntGLM，用于反洗钱（AML）异常检测。">Fine-tuned AntGLM with LoRA for anti-money-laundering (AML) anomaly detection.</li>
+          <li data-zh="用 LangChain 构建能调用计算器和数据库的智能体，GSM8K 推理指标相对提升 20%。">Built a LangChain agent with calculator and database tools, improving GSM8K performance by 20% relative to the baseline.</li>
+          <li data-zh="将资金流转图谱转为文本，通过 LoRA 微调 AntGLM，辅助识别反洗钱调查中的异常交易模式。">Encoded transaction graphs as text and fine-tuned AntGLM with LoRA to flag unusual transaction patterns in anti-money laundering investigations.</li>
         </ul>
       </div>
 
       <div class="job">
         <div class="job-head">
-          <span class="job-role" data-zh="人工智能实习生">AI Engineer Intern</span>
+          <div class="job-identity"><h3 class="job-org" data-zh="道富银行（State Street）">State Street</h3><span class="job-role" data-zh="人工智能实习生">AI Engineer Intern</span></div>
           <span class="job-date" data-zh="2022年11月 – 2023年2月">Nov 2022 – Feb 2023</span>
         </div>
-        <div class="job-org" data-zh="道富银行（State Street）">State Street</div>
         <ul>
-          <li data-zh="设计人工智能自动对账系统的对账算法。">Designed the reconciliation algorithms for an AI-based automatic reconciliation system.</li>
+          <li data-zh="设计交易匹配算法，用于金融业务自动对账。">Designed transaction matching algorithms for automated financial reconciliation.</li>
         </ul>
       </div>
     </section>
@@ -251,66 +244,43 @@
     <section class="section" id="honors">
       <h2 class="section-title" data-zh="荣誉奖项">Honors &amp; Awards</h2>
       <ul class="plain-list">
-        <li data-zh='<b>2012 之星奖</b>（华为）— 2026'><b>2012 Star Award</b>, Huawei — 2026</li>
-        <li data-zh='<b>STDT 优秀项目交付奖</b>（昇腾基础软件）— 2026'><b>STDT Outstanding Project Delivery Award</b>, Ascend Basic Software — 2026</li>
+        <li data-zh='<b>明日之星</b>（华为）— 2026年11月'><b>Rising Star Award</b>, Huawei — Nov 2026</li>
+        <li data-zh='<b>STDT 优秀项目交付奖</b>（昇腾基础软件）— 2026年6月'><b>STDT Outstanding Project Delivery Award</b>, Ascend Basic Software — Jun 2026</li>
+        <li data-zh='<b>2012 之星奖</b>（华为）— 2026年5月'><b>2012 Star Award</b>, Huawei — May 2026</li>
         <li data-zh='<b>美国国家科学基金会 REU 奖学金</b> — 2022'><b>NSF REU Scholarship</b>, National Science Foundation — 2022</li>
         <li data-zh='<b>MCM/ICM 国际大学生数学建模竞赛 Meritorious Winner</b>（前 7%，共 10,053 队）— 2021'><b>MCM/ICM Meritorious Winner</b> (Top 7% of 10,053 teams) — 2021</li>
       </ul>
     </section>
 
-    <section class="section" id="travel">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title" data-zh="旅行足迹">Travel</h2>
-          <p class="section-kicker" data-zh="工作之外，我爱探索世界。地图和清单由控制台实时更新。">Away from the terminal, I love exploring the world. The map and checklist are updated live from the console.</p>
-        </div>
-        <div class="travel-live">
-          <span class="live-dot"></span>
-          <span id="travel-source">live data</span>
-          <span class="sep">·</span>
-          <span data-zh="更新于">Updated</span> <span id="travel-updated">—</span>
-          <button id="travel-refresh" class="icon-btn" type="button" aria-label="Refresh travel data" data-zh-aria-label="刷新旅行数据" title="Refresh / 刷新">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <div class="travel-stats">
-        <div class="travel-stat"><b id="visited-count">0</b><span data-zh="已到访">Visited</span></div>
-        <div class="travel-stat"><b id="planned-count">0</b><span data-zh="计划中">Planned</span></div>
-        <div class="travel-stat"><b id="travel-progress-pct">0%</b><span data-zh="世界进度">World</span></div>
-        <div class="travel-stat"><b id="total-count">0</b><span data-zh="国家总数">Countries</span></div>
-      </div>
-      <div class="travel-progress">
-        <div class="progress-track"><div class="progress-fill" id="travel-progress-fill"></div></div>
-        <span class="progress-label" id="travel-progress-label"></span>
-      </div>
-
-      <div class="travel-map-wrap">
-        <div id="travel-map" role="region" aria-label="World map of visited countries / 已到访国家世界地图"></div>
-        <div class="map-legend" aria-hidden="true">
-          <span><i class="legend-chip visited"></i><span data-zh="已到访">Visited</span></span>
-          <span><i class="legend-chip planned"></i><span data-zh="计划中">Planned</span></span>
-          <span><i class="legend-chip not-yet"></i><span data-zh="未到访">Not yet</span></span>
-        </div>
-        <p class="map-hint" data-zh="点击国家查看详情，滚轮缩放已关闭。">Click a country to focus it. Scroll-wheel zoom is off by default.</p>
-      </div>
-
-      <noscript><p class="muted">Enable JavaScript to load the map and gallery.</p></noscript>
-    </section>
-
-    <section class="section" id="gallery">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title" data-zh="相册">Gallery</h2>
-          <p class="section-kicker" data-zh="旅途中拍下的照片，由控制台直接上传和管理。">Photos from my travels, uploaded and managed from the console.</p>
-        </div>
-        <div class="gallery-meta"><span id="gallery-count">0</span> <span data-zh="张照片">photos</span> <span class="sep">·</span> <span data-zh="更新于">Updated</span> <span id="gallery-updated">—</span></div>
-      </div>
-      <div id="gallery-filters" class="filter-chips" role="group" aria-label="Filter photos by year" hidden></div>
-      <div class="gallery-grid" id="gallery-grid">
-        <p class="gallery-empty" data-zh="照片正在整理中，稍后再来看看。">Photos are being curated. Check back soon.</p>
-      </div>
+    <section class="section" id="projects">
+      <h2 class="section-title" data-zh="个人开源项目">Personal open source projects</h2>
+      <ul class="project-index">
+        <li>
+          <a class="project-name" href="https://fledge.hugoxk.online/">Fledge ↗</a>
+          <span data-zh="给 GitHub 仓库设定维护目标，编程智能体会在隔离环境里修改代码、运行测试，再提交 PR 供你评审。">Set a goal for a GitHub repository. A coding agent makes changes in an isolated workspace, runs tests and opens a pull request for review.</span>
+          <a class="repo" href="https://github.com/HugoXK/fledge" aria-label="Fledge on GitHub">GitHub ↗</a>
+        </li>
+        <li>
+          <a class="project-name" href="https://janus.hugoxk.online/">Janus ↗</a>
+          <span data-zh="记录一次市场预测、当时的依据和把握程度，等结果揭晓后，看看自己在哪类判断上过于自信。">Log a market forecast, its evidence and your confidence. Compare it with the outcome to see where you tend to be overconfident.</span>
+          <a class="repo" href="https://github.com/HugoXK/janus" aria-label="Janus on GitHub">GitHub ↗</a>
+        </li>
+        <li>
+          <a class="project-name" href="https://lares.hugoxk.online/">Lares ↗</a>
+          <span data-zh="让 AI 角色记住之前聊过的事，保持一贯的性格。你可以随时查看、更正或删除它的记忆。">Give an AI companion a consistent personality across conversations. Review, correct or erase what it remembers.</span>
+          <a class="repo" href="https://github.com/HugoXK/lares" aria-label="Lares on GitHub">GitHub ↗</a>
+        </li>
+        <li>
+          <a class="project-name" href="https://daythread.hugoxk.online/">Daythread ↗</a>
+          <span data-zh="在本地按你确认的计划执行任务，记录每一步操作。中断后可以检查进度，从上次停下的地方继续。">Run an approved plan on your own computer, inspect each step and pick up where you left off after an interruption.</span>
+          <a class="repo" href="https://github.com/HugoXK/daythread" aria-label="Daythread on GitHub">GitHub ↗</a>
+        </li>
+        <li>
+          <a class="project-name" href="https://latent.hugoxk.online/">Latent ↗</a>
+          <span data-zh="从一句模糊的想法开始，通过追问厘清需求，把已有证据和待验证的假设整理成一页项目简报。">Turn a rough idea into a one-page brief through follow-up questions that separate evidence from assumptions.</span>
+          <a class="repo" href="https://github.com/HugoXK/latent" aria-label="Latent on GitHub">GitHub ↗</a>
+        </li>
+      </ul>
     </section>
   </main>
 
@@ -326,11 +296,7 @@
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
 </button>
 
-<script src="js/site-config.js?v=8"></script>
-<script src="js/countries-list.js?v=8"></script>
 <script src="js/i18n.js?v=8"></script>
-<script src="js/travel.js?v=8"></script>
-<script src="js/gallery.js?v=8"></script>
 <script src="js/ui.js?v=8"></script>
 </body>
 </html>

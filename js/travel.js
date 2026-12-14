@@ -20,7 +20,6 @@
     layersByName: {},
     markers: {},
     updatedAt: null,
-    source: "local",
     map: null,
     geoLayer: null,
     markerLayer: null,
@@ -88,6 +87,9 @@
   }
 
   function fetchRemote() {
+    if (location.protocol === "file:") {
+      return Promise.resolve({ entries: parseChecklist(), updatedAt: TRAVEL_SNAPSHOT_DATE });
+    }
     var url = cfg().travelUrl;
     if (!url || typeof fetch !== "function") { return Promise.reject(new Error("no endpoint")); }
     var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
@@ -134,12 +136,12 @@
   function mapColors() {
     if (themeIsDark()) {
       return {
-        ocean: "#0d0c0b",
-        visited: { color: "#ff9b91", weight: 1.1, fillColor: "#ff6b5e", fillOpacity: 0.78 },
-        planned: { color: "#ff8b80", weight: 1, dashArray: "5 4", fillColor: "#5b2d2a", fillOpacity: 0.75 },
-        unvisited: { color: "#3a352e", weight: 0.7, fillColor: "#1a1815", fillOpacity: 0.95 },
-        markerVisited: { radius: 5, color: "#ff9b91", weight: 1, fillColor: "#ff6b5e", fillOpacity: 0.9 },
-        markerPlanned: { radius: 4, color: "#ff8b80", weight: 1, dashArray: "3 2", fillColor: "#5b2d2a", fillOpacity: 0.9 }
+        ocean: "#081429",
+        visited: { color: "#ff9b91", weight: 1.1, fillColor: "#ff966b", fillOpacity: 0.78 },
+        planned: { color: "#ff8b80", weight: 1, dashArray: "5 4", fillColor: "#704359", fillOpacity: 0.75 },
+        unvisited: { color: "#344867", weight: 0.7, fillColor: "#182c46", fillOpacity: 0.95 },
+        markerVisited: { radius: 5, color: "#ff9b91", weight: 1, fillColor: "#ff966b", fillOpacity: 0.9 },
+        markerPlanned: { radius: 4, color: "#ff8b80", weight: 1, dashArray: "3 2", fillColor: "#704359", fillOpacity: 0.9 }
       };
     }
     return {
@@ -165,13 +167,12 @@
     if (el) { el.textContent = value; }
   }
 
-  function applyData(entries, updatedAt, source) {
+  function applyData(entries, updatedAt) {
     state.entries = entries.slice();
     state.byName = {};
     state.total = entries.length;
     entries.forEach(function (item) { state.byName[item.name] = item; });
     state.updatedAt = updatedAt || null;
-    state.source = source;
     renderStats();
     updateMap();
   }
@@ -193,22 +194,7 @@
     if (fill) { fill.style.width = pct.toFixed(1) + "%"; }
     var label = document.getElementById("travel-progress-label");
     if (label) { label.textContent = visited + " / " + state.total + " \u00b7 " + pct.toFixed(1) + "%"; }
-    var updated = document.getElementById("travel-updated");
-    if (updated) {
-      if (state.updatedAt) {
-        var d = new Date(state.updatedAt);
-        updated.textContent = isNaN(d.getTime()) ? state.updatedAt : d.toLocaleDateString(currentLang() === "zh" ? "zh-CN" : "en-GB", { year: "numeric", month: "short", day: "numeric" });
-      } else {
-        updated.textContent = currentLang() === "zh" ? "本地" : "local";
-      }
-    }
-    var source = document.getElementById("travel-source");
-    if (source) {
-      source.textContent = state.source === "remote"
-        ? (currentLang() === "zh" ? "实时数据" : "live data")
-        : (currentLang() === "zh" ? "本地备用数据" : "local fallback");
-      source.setAttribute("data-source", state.source);
-    }
+    cfg().showDate("travel-updated", state.updatedAt);
   }
 
   function loadScript(src, cb) {
@@ -335,16 +321,16 @@
     if (loadedRemote && !force) { return Promise.resolve(); }
     return fetchRemote().then(function (data) {
       loadedRemote = true;
-      applyData(data.entries, data.updatedAt, "remote");
+      applyData(data.entries, data.updatedAt);
     }).catch(function () {
       loadedRemote = true;
-      applyData(parseChecklist(), null, "local");
+      if (!state.updatedAt) { applyData(parseChecklist(), TRAVEL_SNAPSHOT_DATE); }
     });
   }
 
   onReady(function () {
     bindUi();
-    applyData(parseChecklist(), null, "local");
+    applyData(parseChecklist(), TRAVEL_SNAPSHOT_DATE);
 
     var target = document.getElementById("travel");
     function start() {

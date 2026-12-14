@@ -10,7 +10,22 @@
 <meta name="description" content="Curriculum vitae of Ke Xu — Algorithm Engineer II at Huawei 2012 Laboratory." />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="stylesheet" href="css/normalize.css" />
-<link rel="stylesheet" href="css/main.css?v=8" />
+<link rel="stylesheet" href="css/main.css?v=9" />
+<style media="print">
+  html[data-theme] body { background: white; }
+  .cv-sheet {
+    --ink: #111827;
+    --ink-2: #253449;
+    --muted: #41516a;
+    --line: #d1dae3;
+    --accent: #065b70;
+    line-height: 1.46;
+  }
+  .cv-section { padding-top: 14px; }
+  .cv-section h2 { margin-bottom: 7px; }
+  .cv-item { margin-bottom: 10px; }
+  .cv-research { break-before: page; padding-top: 0; }
+</style>
 <script>
 (function () {
   try {
@@ -62,44 +77,38 @@
 
     <section class="cv-section">
       <h2>Summary</h2>
-      <p style="margin: 0; color: var(--ink-2); font-size: 0.9rem;">Algorithm engineer working on large-scale RLHF post-training and autonomous agent systems. At Huawei 2012 Laboratory I implemented GRPO/DAPO training modules on Ascend NPU clusters and now build multi-agent schedulers and recursive self-improvement (RSI) loops with held-out evaluation and auditable skill libraries.</p>
+      <p style="margin: 0; color: var(--ink-2); font-size: 0.9rem;">Algorithm engineer specializing in recursive self-improvement for coding and scientific agents. Led the RSI module in ScienceDiscovery and developed search algorithms for AgentDescent. Optimized reinforcement learning for a 75B model on Ascend clusters.</p>
     </section>
 
     <section class="cv-section">
       <h2>Experience</h2>
       <div class="cv-item">
         <div class="cv-role"><b>Algorithm Engineer II · Huawei 2012 Laboratory</b><span>May 2025 – Present</span></div>
-        <div class="cv-org">Large-Scale RLHF Training · Agent Systems for Scientific Discovery</div>
+        <div class="cv-org">Core contributor to AgentDescent, FlyBot and LaunchPad</div>
         <ul class="cv-list">
-          <li>Implemented core modules of GRPO and DAPO for large-scale RLHF training on Ascend NPU clusters.</li>
-          <li>Led GRPO training and tuning for large models, including dynamic sequence packing for long chain-of-thought samples and cluster-scale stability validation.</li>
-          <li>Designed and built a pluggable DAG-based multi-agent scheduler with configurable node types and dependencies for a scientific-discovery agent framework.</li>
-          <li>Building an RSI loop: rollout, failure-driven skill induction and top-K frontier selection over versioned, auditable skill libraries under strict train/validation/test discipline.</li>
-          <li>Exploring open-ended evolution with island populations, MAP-Elites quality-diversity archives and tree search; next, self-generated evaluation tasks.</li>
-        </ul>
-        <div class="cv-org" style="margin-top:8px; color:var(--ink); font-weight:600;">Open source RSI · AgentDescent / FlyBot</div>
-        <ul class="cv-list">
-          <li>Core contributor to AgentDescent, a parallel, asynchronous self-evolution framework where prompts, skills and code are versioned artifacts; candidates are evaluated on held-out tasks and only evidence-backed changes are committed.</li>
-          <li>Work spans conflict-aware merging of parallel edits, acceptance gates, RSI metrics and auditable skill libraries.</li>
-          <li>Contributor to FlyBot, RSI-oriented agent software: role-scoped bots split engineering work down a tree, with risk-tiered CI, review and a merge queue; it is the long-lived software counterpart to the AgentDescent framework.</li>
+          <li><b><a href="https://github.com/ThinkFlowLab/agentdescent">AgentDescent</a></b> — Designed adaptive search algorithms that use prior evaluations to allocate inference budgets across changes to prompts, skills and code. Tested whether the learned strategies transfer to unseen tasks.</li>
+          <li><b><a href="https://github.com/openJiuwen-ai/sciencediscovery">ScienceDiscovery</a></b> — Led development of the RSI module, combining tree search and evolutionary algorithms to refine solutions based on experimental results. Improved scheduling and failure recovery in ScienceAgent.</li>
+          <li><b><a href="https://github.com/HugoXK/FlyBot/tree/flybot-v1.0-final">FlyBot</a></b> — Built a shared interface for model routing, plugin permissions and usage limits. Extended memory retrieval across sessions and traced agent and tool calls with OpenTelemetry.</li>
+          <li><b><a href="https://github.com/ThinkFlowLab/LaunchPad/">LaunchPad</a></b> — Improved scheduling, execution limits and recovery for coding agents handling GitHub issues and pull requests. Extended Feishu integration so teams can start and track tasks in group chats.</li>
+          <li><b>MindSpore RLHF</b> — Optimized GRPO training for a 75B model on Ascend clusters, dynamically batching sequences of up to 32K tokens. Built an evaluation pipeline that measured a two-point gain on AIME 2024 after 50 training steps.</li>
         </ul>
       </div>
       <div class="cv-item">
         <div class="cv-role"><b>Algorithm Engineer Intern · Ant Group</b><span>Jun 2023 – Sep 2023</span></div>
         <ul class="cv-list">
-          <li>Built a financial agent prototype on AntGLM and LangChain with ReAct-style reasoning, hybrid BM25/embedding retrieval and multi-turn tool calling.</li>
-          <li>Fine-tuned AntGLM with LoRA for anti-money-laundering anomaly detection.</li>
+          <li>Built a LangChain agent with calculator and database tools, improving GSM8K performance by 20% relative to the baseline.</li>
+          <li>Encoded transaction graphs as text and fine-tuned AntGLM with LoRA to flag unusual transaction patterns in anti-money laundering investigations.</li>
         </ul>
       </div>
       <div class="cv-item">
         <div class="cv-role"><b>AI Engineer Intern · State Street</b><span>Nov 2022 – Feb 2023</span></div>
         <ul class="cv-list">
-          <li>Designed reconciliation algorithms for an AI-based automatic reconciliation system.</li>
+          <li>Designed transaction matching algorithms for automated financial reconciliation.</li>
         </ul>
       </div>
     </section>
 
-    <section class="cv-section">
+    <section class="cv-section cv-research">
       <h2>Research</h2>
       <div class="cv-item">
         <div class="cv-role"><b>Active Learning on Knowledge Graph Question Answering</b><span>Summer 2022</span></div>
@@ -136,10 +145,22 @@
     <section class="cv-section">
       <h2>Honors</h2>
       <ul class="cv-list">
-        <li>2012 Star Award, Huawei — 2026</li>
-        <li>STDT Outstanding Project Delivery Award, Ascend Basic Software — 2026</li>
+        <li><b>Rising Star Award</b>, Huawei — Nov 2026</li>
+        <li><b>STDT Outstanding Project Delivery Award</b>, Ascend Basic Software — Jun 2026</li>
+        <li><b>2012 Star Award</b>, Huawei — May 2026</li>
         <li>NSF REU Scholarship, National Science Foundation — 2022</li>
         <li>MCM/ICM Meritorious Winner (Top 7% of 10,053 teams) — 2021</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Personal open source projects</h2>
+      <ul class="cv-list">
+        <li><a href="https://fledge.hugoxk.online/">Fledge</a> — Runs coding agents in isolated workspaces and submits tested changes for review.</li>
+        <li><a href="https://janus.hugoxk.online/">Janus</a> — Records market forecasts and compares confidence with actual outcomes.</li>
+        <li><a href="https://lares.hugoxk.online/">Lares</a> — Lets users inspect and edit what an AI companion remembers across conversations.</li>
+        <li><a href="https://daythread.hugoxk.online/">Daythread</a> — Runs approved tasks locally and resumes interrupted work from a step-by-step log.</li>
+        <li><a href="https://latent.hugoxk.online/">Latent</a> — Turns a rough idea into a brief that separates evidence from assumptions.</li>
       </ul>
     </section>
 

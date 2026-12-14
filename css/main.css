@@ -1481,7 +1481,7 @@ body.lightbox-open { overflow: hidden; }
   .contact-row { gap: 9px; }
   .header .email { font-size: 0.74rem; }
   .nav-bar {
-    top: 8px;
+    position: static;
     flex-wrap: wrap;
     justify-content: center;
     gap: 2px;
@@ -1491,7 +1491,7 @@ body.lightbox-open { overflow: hidden; }
   }
   .nav-bar a { padding: 5px 9px; font-size: 0.78rem; }
   .nav-bar .nav-external { margin-left: 0; }
-  .section { padding: 22px 20px; border-radius: 16px; }
+  .section { scroll-margin-top: 12px; padding: 22px 20px; border-radius: 16px; }
   .section::before { left: 20px; }
   .section-title { font-size: 1.35rem; }
   .news-item { grid-template-columns: 1fr; gap: 3px; padding: 12px 0; }
@@ -1561,7 +1561,8 @@ body.lightbox-open { overflow: hidden; }
   .section-title { font-size: 13pt; }
   .section-title::before { display: none; }
   .section { break-inside: avoid; }
-  .job, .research-item, .plain-list li { break-inside: avoid; }
+  .cv-section h2 { break-after: avoid; }
+  .cv-item, .cv-list li, .oss-entry, .job, .research-item, .plain-list li { break-inside: avoid; }
   .research-item { background: #fff; }
   .post-body a { color: #111; text-decoration: underline; }
   .cv-toolbar { display: none; }

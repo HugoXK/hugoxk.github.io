@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 392 270" fill="none">
+  <defs>
+    <linearGradient id="flow" x2="1" y2="1">
+      <stop stop-color="#36eee2"/><stop offset=".55" stop-color="#69baff"/><stop offset="1" stop-color="#bf91ff"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#047ab0" stop-opacity=".55"/><stop offset="1" stop-color="#114175" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="mesh" width="16" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 0L16 9M0 9L16 0" stroke="#7cfff2" stroke-width=".5" opacity=".45"/>
+    </pattern>
+    <g id="layer" stroke="url(#flow)">
+      <path d="M-67 0L0 -36 67 0 0 36Z" fill="#0f2e50"/>
+      <path d="M-67 0L0 -36 67 0 0 36Z" fill="url(#mesh)"/>
+      <path d="M-67 0v6L0 42 67 6V0L0 36Z" fill="#0b243e"/>
+    </g>
+    <g id="node" stroke="currentColor">
+      <circle r="12" fill="#0d2039"/><circle r="4" fill="currentColor"/>
+    </g>
+  </defs>
+  <ellipse cx="197" cy="134" rx="195" ry="154" fill="url(#light)"/>
+  <g stroke="#7fceff" opacity=".25">
+    <circle cx="196" cy="133" r="111" stroke-dasharray="1 5" stroke-width="3"/>
+    <circle cx="196" cy="133" r="101"/>
+    <path d="M196 0V270M0 133H392M48 51L350 216M48 216L350 51" stroke-dasharray="3 5"/>
+    <path d="M20 94H63L107 138H278L316 100H392M0 185H55L92 148H285L315 178H392M94 235L113 216H251L288 253H392"/>
+  </g>
+  <g stroke="url(#flow)" stroke-width="1.6">
+    <path id="route" d="M79 69H115L141 43H250L276 69H313V197H276L250 223H141L115 197H79Z"/>
+    <path d="M79 69L196 133 313 69M79 197L196 133 313 197"/>
+  </g>
+  <g stroke="#90deff" stroke-width="2"><path d="M192 39l6 4-6 4M317 130l-4 6-4-6M200 219l-6 4 6 4M75 136l4-6 4 6"/></g>
+  <use xlink:href="#layer" x="196" y="153"/>
+  <use xlink:href="#layer" x="196" y="131"/>
+  <use xlink:href="#layer" x="196" y="109"/>
+  <path d="M168 109l28-15 28 15-28 15Z" fill="#66ffee" stroke="#e5ffff"/>
+  <use xlink:href="#node" x="79" y="69" color="#65ffe4"/>
+  <use xlink:href="#node" x="313" y="69" color="#73deff"/>
+  <use xlink:href="#node" x="313" y="197" color="#ce9cff"/>
+  <use xlink:href="#node" x="79" y="197" color="#8cbfff"/>
+  <g font-family="monospace" font-size="10.5" letter-spacing="1.6" text-anchor="middle" fill="#cbebff">
+    <text x="79" y="45">PLAN</text><text x="313" y="45">ACT</text>
+    <text x="313" y="229">OBSERVE</text><text x="79" y="229">REFLECT</text>
+  </g>
+  <style>@media(prefers-reduced-motion:no-preference){#pulse{animation:trace 15s linear infinite}}@keyframes trace{to{stroke-dashoffset:-1000}}</style>
+  <path id="pulse" pathLength="1000" d="M79 69H115L141 43H250L276 69H313V197H276L250 223H141L115 197H79Z" stroke="#ddffff" stroke-dasharray="16 234" stroke-width="2.5"/>
+</svg>
