@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T11:20:49.754Z",
+  "updatedAt": "2026-12-15T11:23:29.656Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -99,7 +99,28 @@
       "height": 1086,
       "file": "/portfolio/a3bca8da906b483b8707.png",
       "thumb": "/portfolio/a3bca8da906b483b8707-thumb.png",
-      "createdAt": "2026-12-15T11:20:49.754Z",
+      "createdAt": "2026-12-15T11:20:49.754Z"
+    },
+    {
+      "id": "bfc8ac21b87a4a549505",
+      "title": "Sacred Light at Notre-Dame",
+      "titleZh": "穹顶圣辉 · 蒙特利尔圣母大教堂",
+      "caption": "Beneath the intricate Gothic Revival vaults of Notre-Dame Basilica, hues of violet, sapphire and gold illuminate the sanctuary. Architecture and light converge in a quiet expression of the sublime.",
+      "captionZh": "哥特复兴式的穹顶之下，紫罗兰、宝石蓝与鎏金光影流转于繁复的雕饰之间。建筑与光在此相遇，将信仰与艺术凝结为一种静默的崇高。",
+      "location": "Montreal, Canada",
+      "date": "2024-07",
+      "tags": [
+        "travel",
+        "architecture",
+        "basilica",
+        "gothic-revival",
+        "heritage"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "file": "/portfolio/bfc8ac21b87a4a549505.png",
+      "thumb": "/portfolio/bfc8ac21b87a4a549505-thumb.png",
+      "createdAt": "2026-12-15T11:23:29.656Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
