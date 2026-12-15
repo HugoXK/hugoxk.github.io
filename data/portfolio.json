@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:45:15.876Z",
+  "updatedAt": "2026-12-15T15:45:23.570Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -103,27 +103,6 @@
       "createdAt": "2026-12-15T11:23:29.656Z"
     },
     {
-      "id": "283bbec1686a403b91fd",
-      "title": "Bryce Canyon · Sculpted by Time",
-      "titleZh": "岁月雕刻的赤色石林 · 布莱斯峡谷",
-      "caption": "Beneath the vast blue sky of Utah, countless crimson and amber rock spires rise from the Bryce Amphitheater. Sculpted by frost, water and time, the landscape stands as a monumental expression of Earth's geological artistry.",
-      "captionZh": "犹他州湛蓝的苍穹之下，赤红与琥珀色的岩柱层叠而立。霜雪、流水与漫长岁月共同雕琢出这座天然剧场，将大地的地质史凝固成一片壮阔的石林。",
-      "location": "Bryce Canyon, USA",
-      "date": "2024-12",
-      "tags": [
-        "travel",
-        "landscape",
-        "national-park",
-        "geology",
-        "american-west"
-      ],
-      "width": 1448,
-      "height": 1086,
-      "file": "/portfolio/283bbec1686a403b91fd.png",
-      "thumb": "/portfolio/283bbec1686a403b91fd-thumb.png",
-      "createdAt": "2026-12-15T15:42:17.375Z"
-    },
-    {
       "id": "eb849ec0b0144bada1ea",
       "title": "South Beach in Technicolor",
       "titleZh": "南海滩的色彩诗篇",
@@ -143,6 +122,27 @@
       "file": "/portfolio/eb849ec0b0144bada1ea.png",
       "thumb": "/portfolio/eb849ec0b0144bada1ea-thumb.png",
       "createdAt": "2026-12-15T15:44:04.431Z"
+    },
+    {
+      "id": "283bbec1686a403b91fd",
+      "title": "Bryce Canyon · Sculpted by Time",
+      "titleZh": "岁月雕刻的赤色石林 · 布莱斯峡谷",
+      "caption": "Beneath the vast blue sky of Utah, countless crimson and amber rock spires rise from the Bryce Amphitheater. Sculpted by frost, water and time, the landscape stands as a monumental expression of Earth's geological artistry.",
+      "captionZh": "犹他州湛蓝的苍穹之下，赤红与琥珀色的岩柱层叠而立。霜雪、流水与漫长岁月共同雕琢出这座天然剧场，将大地的地质史凝固成一片壮阔的石林。",
+      "location": "Bryce Canyon, USA",
+      "date": "2024-12",
+      "tags": [
+        "travel",
+        "landscape",
+        "national-park",
+        "geology",
+        "american-west"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/283bbec1686a403b91fd.png",
+      "thumb": "/portfolio/283bbec1686a403b91fd-thumb.png",
+      "createdAt": "2026-12-15T15:42:17.375Z"
     },
     {
       "id": "666eed66eab146dd82f4",
