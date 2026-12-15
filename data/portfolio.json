@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:42:17.375Z",
+  "updatedAt": "2026-12-15T15:44:04.431Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -141,7 +141,28 @@
       "height": 1086,
       "file": "/portfolio/283bbec1686a403b91fd.png",
       "thumb": "/portfolio/283bbec1686a403b91fd-thumb.png",
-      "createdAt": "2026-12-15T15:42:17.375Z",
+      "createdAt": "2026-12-15T15:42:17.375Z"
+    },
+    {
+      "id": "eb849ec0b0144bada1ea",
+      "title": "South Beach in Technicolor",
+      "titleZh": "南海滩的色彩诗篇",
+      "caption": "A colorful lifeguard tower stands between the pale sands of South Beach and the turquoise Atlantic. Beneath an expansive Florida sky, Miami's playful Art Deco spirit finds its simplest expression.",
+      "captionZh": "洁白的沙滩与碧蓝的大西洋之间，一座色彩明艳的救生塔静静伫立。佛罗里达辽阔的晴空之下，迈阿密独有的装饰艺术美学，被凝练成一帧明快而自由的海滨风景。",
+      "location": "Miami Beach, Florida, USA",
+      "date": "2024-07",
+      "tags": [
+        "travel",
+        "beach",
+        "art-deco",
+        "minimalism",
+        "coastal"
+      ],
+      "width": 1254,
+      "height": 1254,
+      "file": "/portfolio/eb849ec0b0144bada1ea.png",
+      "thumb": "/portfolio/eb849ec0b0144bada1ea-thumb.png",
+      "createdAt": "2026-12-15T15:44:04.431Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
