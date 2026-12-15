@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:44:04.431Z",
+  "updatedAt": "2026-12-15T15:44:27.489Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -102,27 +102,6 @@
       "createdAt": "2026-10-29T14:48:32.844Z"
     },
     {
-      "id": "bfc8ac21b87a4a549505",
-      "title": "Sacred Light at Notre-Dame",
-      "titleZh": "穹顶圣辉 · 蒙特利尔圣母大教堂",
-      "caption": "Beneath the intricate Gothic Revival vaults of Notre-Dame Basilica, hues of violet, sapphire and gold illuminate the sanctuary. Architecture and light converge in a quiet expression of the sublime.",
-      "captionZh": "哥特复兴式的穹顶之下，紫罗兰、宝石蓝与鎏金光影流转于繁复的雕饰之间。建筑与光在此相遇，将信仰与艺术凝结为一种静默的崇高。",
-      "location": "Montreal, Canada",
-      "date": "2024-07",
-      "tags": [
-        "travel",
-        "architecture",
-        "basilica",
-        "gothic-revival",
-        "heritage"
-      ],
-      "width": 1080,
-      "height": 1080,
-      "file": "/portfolio/bfc8ac21b87a4a549505.png",
-      "thumb": "/portfolio/bfc8ac21b87a4a549505-thumb.png",
-      "createdAt": "2026-12-15T11:23:29.656Z"
-    },
-    {
       "id": "283bbec1686a403b91fd",
       "title": "Bryce Canyon · Sculpted by Time",
       "titleZh": "岁月雕刻的赤色石林 · 布莱斯峡谷",
@@ -144,6 +123,27 @@
       "createdAt": "2026-12-15T15:42:17.375Z"
     },
     {
+      "id": "bfc8ac21b87a4a549505",
+      "title": "Sacred Light at Notre-Dame",
+      "titleZh": "穹顶圣辉 · 蒙特利尔圣母大教堂",
+      "caption": "Beneath the intricate Gothic Revival vaults of Notre-Dame Basilica, hues of violet, sapphire and gold illuminate the sanctuary. Architecture and light converge in a quiet expression of the sublime.",
+      "captionZh": "哥特复兴式的穹顶之下，紫罗兰、宝石蓝与鎏金光影流转于繁复的雕饰之间。建筑与光在此相遇，将信仰与艺术凝结为一种静默的崇高。",
+      "location": "Montreal, Canada",
+      "date": "2024-07",
+      "tags": [
+        "travel",
+        "architecture",
+        "basilica",
+        "gothic-revival",
+        "heritage"
+      ],
+      "width": 1080,
+      "height": 1080,
+      "file": "/portfolio/bfc8ac21b87a4a549505.png",
+      "thumb": "/portfolio/bfc8ac21b87a4a549505-thumb.png",
+      "createdAt": "2026-12-15T11:23:29.656Z"
+    },
+    {
       "id": "eb849ec0b0144bada1ea",
       "title": "South Beach in Technicolor",
       "titleZh": "南海滩的色彩诗篇",
@@ -162,8 +162,7 @@
       "height": 1254,
       "file": "/portfolio/eb849ec0b0144bada1ea.png",
       "thumb": "/portfolio/eb849ec0b0144bada1ea-thumb.png",
-      "createdAt": "2026-12-15T15:44:04.431Z",
-      "uploadedBy": "ke.xu@zju.edu.cn"
+      "createdAt": "2026-12-15T15:44:04.431Z"
     }
   ]
 }
