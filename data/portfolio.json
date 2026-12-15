@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T11:19:23.524Z",
+  "updatedAt": "2026-12-15T11:20:49.754Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -80,6 +80,27 @@
       "file": "/portfolio/666eed66eab146dd82f4.png",
       "thumb": "/portfolio/666eed66eab146dd82f4-thumb.png",
       "createdAt": "2026-10-29T14:48:32.844Z"
+    },
+    {
+      "id": "a3bca8da906b483b8707",
+      "title": "The Architecture of Knowledge",
+      "titleZh": "知识的几何 · 维多利亚州立图书馆",
+      "caption": "Framed by a graceful arch, the La Trobe Reading Room unfolds in perfect symmetry. Radiating oak desks, green reading lamps and centuries of collected knowledge lend a quiet dignity to the heart of Melbourne.",
+      "captionZh": "穿过古典拱门，拉筹伯阅览室的几何秩序尽收眼底。放射状的木质长桌、幽绿的阅读灯与层叠的藏书，共同构成墨尔本城市深处一方静谧的精神天地。",
+      "location": "Melbourne, Australia",
+      "date": "2025-02",
+      "tags": [
+        "travel",
+        "architecture",
+        "library",
+        "heritage"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/a3bca8da906b483b8707.png",
+      "thumb": "/portfolio/a3bca8da906b483b8707-thumb.png",
+      "createdAt": "2026-12-15T11:20:49.754Z",
+      "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
 }
