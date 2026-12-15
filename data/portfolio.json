@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-29T14:59:19.627Z",
+  "updatedAt": "2026-12-15T09:25:34.304Z",
   "items": [
+    {
+      "id": "1ed2638247494c5fb996",
+      "title": "Where the Road Meets the Horizon",
+      "titleZh": "公路尽头 · 纪念碑谷",
+      "caption": "Beneath an immense desert sky, Highway 163 stretches toward the sandstone silhouettes of Monument Valley. Immortalized in Forrest Gump, this solitary stretch of road captures the timeless grandeur of the American West.",
+      "captionZh": "苍穹之下，163号公路穿过赤色荒原，延伸至纪念碑谷的砂岩群峰。《阿甘正传》在这里留下了经典的电影画面，而时间与风沙，早已在这片土地上刻下美国西部最壮阔的轮廓。",
+      "location": "Monument Valley, USA",
+      "date": "2024-12",
+      "tags": [
+        "travel",
+        "landscape",
+        "american-west"
+      ],
+      "width": 1440,
+      "height": 1080,
+      "file": "/portfolio/1ed2638247494c5fb996.png",
+      "thumb": "/portfolio/1ed2638247494c5fb996-thumb.png",
+      "createdAt": "2026-12-15T04:50:50.469Z",
+      "uploadedBy": "ke.xu@zju.edu.cn"
+    },
     {
       "id": "d558467905d8465ba590",
       "title": "Giraffe with Sydney Skyline",
