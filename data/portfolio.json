@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T10:02:59.869Z",
+  "updatedAt": "2026-12-15T10:05:54.295Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -60,22 +60,6 @@
       "file": "/portfolio/666eed66eab146dd82f4.png",
       "thumb": "/portfolio/666eed66eab146dd82f4-thumb.png",
       "createdAt": "2026-10-29T14:48:32.844Z"
-    },
-    {
-      "id": "866b8838680644dd95b1",
-      "title": "upload probe 2026-12-15",
-      "titleZh": "????",
-      "caption": "",
-      "captionZh": "",
-      "location": "",
-      "date": "",
-      "tags": [],
-      "width": 1,
-      "height": 1,
-      "file": "/portfolio/866b8838680644dd95b1.png",
-      "thumb": "/portfolio/866b8838680644dd95b1-thumb.png",
-      "createdAt": "2026-12-15T10:02:59.869Z",
-      "uploadedBy": "admin@hugoxk.online"
     }
   ]
 }
