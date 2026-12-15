@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:45:40.361Z",
+  "updatedAt": "2026-12-15T15:50:34.275Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -163,6 +163,29 @@
       "file": "/portfolio/666eed66eab146dd82f4.png",
       "thumb": "/portfolio/666eed66eab146dd82f4-thumb.png",
       "createdAt": "2026-10-29T14:48:32.844Z"
+    },
+    {
+      "id": "4dd4a947b93b4f19af4d",
+      "title": "Château Frontenac in the Blue Hour",
+      "titleZh": "蓝调时分 · 芳堤娜城堡",
+      "caption": "As twilight settles over Old Québec, the illuminated turrets of Château Frontenac rise against a deep cobalt sky. Perched above the historic city, the château evokes the romance of a bygone era, where the architectural heritage of Europe meets the character of North America.",
+      "captionZh": "暮色渐深，芳堤娜城堡的尖塔在钴蓝色天幕下泛起温暖的金光。俯临魁北克老城，这座城堡式酒店将欧陆的古典风韵与北美的历史记忆，凝结于夜色初临的一瞬。",
+      "location": "Québec City, Canada",
+      "date": "2024-07",
+      "tags": [
+        "travel",
+        "architecture",
+        "blue-hour",
+        "heritage",
+        "nightscape",
+        "château"
+      ],
+      "width": 1254,
+      "height": 1254,
+      "file": "/portfolio/4dd4a947b93b4f19af4d.png",
+      "thumb": "/portfolio/4dd4a947b93b4f19af4d-thumb.png",
+      "createdAt": "2026-12-15T15:50:34.275Z",
+      "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
 }
