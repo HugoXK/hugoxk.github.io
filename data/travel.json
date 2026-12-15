@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-28T03:57:31.087Z",
+  "updatedAt": "2026-12-15T11:16:58.082Z",
   "countries": [
     {
       "name": "Afghanistan",
@@ -659,8 +659,8 @@
     },
     {
       "name": "Malaysia",
-      "status": "unvisited",
-      "date": ""
+      "status": "planned",
+      "date": "2026-01"
     },
     {
       "name": "Maldives",
