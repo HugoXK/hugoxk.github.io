@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:50:34.275Z",
+  "updatedAt": "2026-12-15T15:54:04.904Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -184,7 +184,29 @@
       "height": 1254,
       "file": "/portfolio/4dd4a947b93b4f19af4d.png",
       "thumb": "/portfolio/4dd4a947b93b4f19af4d-thumb.png",
-      "createdAt": "2026-12-15T15:50:34.275Z",
+      "createdAt": "2026-12-15T15:50:34.275Z"
+    },
+    {
+      "id": "17a668a5c96040718fc2",
+      "title": "Chichén Itzá · Echoes of the Maya",
+      "titleZh": "玛雅遗韵 · 库库尔坎金字塔",
+      "caption": "Beneath the vast skies of the Yucatán Peninsula, the stepped pyramid of Kukulcán rises above the ancient city of Chichén Itzá. Its precise geometry bears witness to a civilization that intertwined architecture, astronomy and the rhythms of the cosmos.",
+      "captionZh": "尤卡坦半岛的苍穹之下，库库尔坎金字塔静立于玛雅古城之中。层叠的石阶与严谨的几何秩序，见证着一个古老文明对建筑、天文与宇宙规律的深邃探索。",
+      "location": "Chichén Itzá, Yucatán, Mexico",
+      "date": "2024-07",
+      "tags": [
+        "travel",
+        "architecture",
+        "archaeology",
+        "maya",
+        "unesco",
+        "heritage"
+      ],
+      "width": 1254,
+      "height": 1254,
+      "file": "/portfolio/17a668a5c96040718fc2.png",
+      "thumb": "/portfolio/17a668a5c96040718fc2-thumb.png",
+      "createdAt": "2026-12-15T15:54:04.904Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
