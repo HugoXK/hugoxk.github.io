@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:09:37.305Z",
+  "updatedAt": "2026-12-18T17:11:41.596Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -320,6 +320,29 @@
       "file": "/portfolio/bacd31e973a3463e8903.png",
       "thumb": "/portfolio/bacd31e973a3463e8903-thumb.png",
       "createdAt": "2026-12-18T17:06:49.767Z"
+    },
+    {
+      "id": "0685dfd6462a4ffc997e",
+      "title": "Wat Arun · Golden Reverie",
+      "titleZh": "暹罗夜色 · 金辉黎明寺",
+      "caption": "Against the deep blue of the Bangkok night, Wat Arun rises like a golden beacon above the Chao Phraya. Its shimmering reflection dissolves into the river, carrying the quiet grandeur of Siam into the darkness.",
+      "captionZh": "深蓝色的曼谷夜幕下，黎明寺如一座金色灯塔，静立于湄南河畔。璀璨的塔影随水波缓缓流淌，将古老暹罗的庄严与华美融入无边夜色。",
+      "location": "Bangkok, Thailand",
+      "date": "2026-05",
+      "tags": [
+        "travel",
+        "architecture",
+        "buddhism",
+        "nightscape",
+        "reflection",
+        "thailand"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/0685dfd6462a4ffc997e.png",
+      "thumb": "/portfolio/0685dfd6462a4ffc997e-thumb.png",
+      "createdAt": "2026-12-18T17:11:41.596Z",
+      "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
 }
