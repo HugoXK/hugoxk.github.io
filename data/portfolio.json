@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T16:54:24.393Z",
+  "updatedAt": "2026-12-18T16:55:34.152Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -229,7 +229,29 @@
       "height": 1254,
       "file": "/portfolio/b0e8f5f6fe7a40cdb915.png",
       "thumb": "/portfolio/b0e8f5f6fe7a40cdb915-thumb.png",
-      "createdAt": "2026-12-18T16:54:24.393Z",
+      "createdAt": "2026-12-18T16:54:24.393Z"
+    },
+    {
+      "id": "3962c881493e437e9e7a",
+      "title": "The Architecture of Infinity",
+      "titleZh": "知识的无限矩阵 · 巴斯孔塞洛斯图书馆",
+      "caption": "Suspended steel bookshelves unfold into a seemingly infinite lattice of knowledge, while Gabriel Orozco’s Mobile Matrix floats at the heart of the library. In this monumental space of steel, concrete and light, architecture transforms the act of reading into an exploration of the extraordinary.",
+      "captionZh": "悬空的钢制书架在纵深中层层展开，仿佛一座无尽的知识矩阵。鲸骨装置静悬于中庭，在钢铁、混凝土与自然光构筑的空间里，生命的遗迹与人类的思想彼此映照。",
+      "location": "Mexico City, Mexico",
+      "date": "2024-07",
+      "tags": [
+        "travel",
+        "architecture",
+        "library",
+        "modernism",
+        "contemporary-art",
+        "mexico"
+      ],
+      "width": 1254,
+      "height": 1254,
+      "file": "/portfolio/3962c881493e437e9e7a.png",
+      "thumb": "/portfolio/3962c881493e437e9e7a-thumb.png",
+      "createdAt": "2026-12-18T16:55:34.152Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
