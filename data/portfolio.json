@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:04:31.581Z",
+  "updatedAt": "2026-12-18T17:04:59.085Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -296,7 +296,30 @@
       "height": 1086,
       "file": "/portfolio/c762d6b8e00846e28200.png",
       "thumb": "/portfolio/c762d6b8e00846e28200-thumb.png",
-      "createdAt": "2026-12-18T17:04:31.581Z",
+      "createdAt": "2026-12-18T17:04:31.581Z"
+    },
+    {
+      "id": "d2ae4e8b40a847d19fdb",
+      "title": "Sigiriya · The Kingdom Above the Forest",
+      "titleZh": "丛林之上的失落王城 · 狮子岩",
+      "caption": "Rising above the lush forests of Sri Lanka, the monumental rock fortress of Sigiriya glows in the golden light of the setting sun. Once the royal citadel of King Kashyapa, its weathered cliffs bear silent witness to a kingdom suspended between earth and sky.",
+      "captionZh": "夕阳为狮子岩披上琥珀色的光辉，巍峨的巨岩自苍茫的热带丛林中拔地而起。昔日迦叶波王的空中王城，如今只余岩壁上的岁月痕迹，在天地之间静静诉说着一个消逝王朝的传奇。",
+      "location": "Sigiriya, Sri Lanka",
+      "date": "2026-10",
+      "tags": [
+        "travel",
+        "landscape",
+        "archaeology",
+        "ancient-civilization",
+        "unesco",
+        "heritage",
+        "sri-lanka"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/d2ae4e8b40a847d19fdb.png",
+      "thumb": "/portfolio/d2ae4e8b40a847d19fdb-thumb.png",
+      "createdAt": "2026-12-18T17:04:59.085Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
