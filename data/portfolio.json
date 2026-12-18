@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:11:41.596Z",
+  "updatedAt": "2026-12-18T17:12:55.553Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -341,7 +341,28 @@
       "height": 1086,
       "file": "/portfolio/0685dfd6462a4ffc997e.png",
       "thumb": "/portfolio/0685dfd6462a4ffc997e-thumb.png",
-      "createdAt": "2026-12-18T17:11:41.596Z",
+      "createdAt": "2026-12-18T17:11:41.596Z"
+    },
+    {
+      "id": "9653d5524b2f405c8c60",
+      "title": "Wat Arun · The River of Life",
+      "titleZh": "湄南河畔 · 黎明寺",
+      "caption": "Beneath the tropical sky, the intricate spires of Wat Arun rise above the Chao Phraya River. Passing boats and sunlit ripples capture the unhurried rhythm of Bangkok's riverside life.",
+      "captionZh": "热带晴空之下，黎明寺的佛塔静立于湄南河畔。往来的舟楫划过粼粼波光，古老的信仰与鲜活的城市日常，在河流的脉搏中生生不息。",
+      "location": "Bangkok, Thailand",
+      "date": "2026-05",
+      "tags": [
+        "travel",
+        "architecture",
+        "buddhism",
+        "riverscape",
+        "thailand"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/9653d5524b2f405c8c60.png",
+      "thumb": "/portfolio/9653d5524b2f405c8c60-thumb.png",
+      "createdAt": "2026-12-18T17:12:55.552Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
