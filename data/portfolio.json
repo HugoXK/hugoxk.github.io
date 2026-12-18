@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:04:59.085Z",
+  "updatedAt": "2026-12-18T17:06:49.767Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -319,7 +319,30 @@
       "height": 1086,
       "file": "/portfolio/d2ae4e8b40a847d19fdb.png",
       "thumb": "/portfolio/d2ae4e8b40a847d19fdb-thumb.png",
-      "createdAt": "2026-12-18T17:04:59.085Z",
+      "createdAt": "2026-12-18T17:04:59.085Z"
+    },
+    {
+      "id": "bacd31e973a3463e8903",
+      "title": "Luang Prabang · Between the Sacred and the Everyday",
+      "titleZh": "佛国暮色 · 琅勃拉邦",
+      "caption": "As the last light of day falls over the tiered roofs of Haw Pha Bang, the night market begins to glow beneath the royal temple. Between sacred architecture and the quiet bustle of everyday life, Luang Prabang reveals the timeless grace of an ancient Lao capital.",
+      "captionZh": "落日余晖掠过王宫佛殿层叠的飞檐，夜市的灯火渐次亮起。一边是古老佛国的庄严与静谧，一边是寻常人间的烟火与温情。琅勃拉邦的岁月，便在这两种光影之间缓缓流淌。",
+      "location": "Luang Prabang, Laos",
+      "date": "2026-06",
+      "tags": [
+        "travel",
+        "architecture",
+        "buddhism",
+        "night-market",
+        "street",
+        "unesco",
+        "laos"
+      ],
+      "width": 1672,
+      "height": 941,
+      "file": "/portfolio/bacd31e973a3463e8903.png",
+      "thumb": "/portfolio/bacd31e973a3463e8903-thumb.png",
+      "createdAt": "2026-12-18T17:06:49.767Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
