@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:54:04.904Z",
+  "updatedAt": "2026-12-18T16:54:24.393Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -206,7 +206,30 @@
       "height": 1254,
       "file": "/portfolio/17a668a5c96040718fc2.png",
       "thumb": "/portfolio/17a668a5c96040718fc2-thumb.png",
-      "createdAt": "2026-12-15T15:54:04.904Z",
+      "createdAt": "2026-12-15T15:54:04.904Z"
+    },
+    {
+      "id": "b0e8f5f6fe7a40cdb915",
+      "title": "Guanajuato · A City Painted in Color",
+      "titleZh": "群山之间的色彩之城 · 瓜纳华托",
+      "caption": "Nestled among the mountains of central Mexico, Guanajuato unfolds in a mosaic of terracotta rooftops, ochre churches and colorful hillside homes. Once a prosperous silver-mining city, its winding streets and layered architecture preserve the vibrant character of centuries past.",
+      "captionZh": "墨西哥中部的群山之间，赭红屋瓦、明黄色教堂与缤纷民居沿着山势层层铺展。昔日银矿之城的繁华早已融入曲折街巷与斑斓建筑，在高原的阳光下，延续着跨越数百年的城市生命力。",
+      "location": "Guanajuato, Mexico",
+      "date": "2024-07",
+      "tags": [
+        "travel",
+        "cityscape",
+        "architecture",
+        "colonial",
+        "unesco",
+        "heritage",
+        "mexico"
+      ],
+      "width": 1254,
+      "height": 1254,
+      "file": "/portfolio/b0e8f5f6fe7a40cdb915.png",
+      "thumb": "/portfolio/b0e8f5f6fe7a40cdb915-thumb.png",
+      "createdAt": "2026-12-18T16:54:24.393Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
