@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:12:55.553Z",
+  "updatedAt": "2026-12-18T17:17:43.812Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -362,7 +362,30 @@
       "height": 1086,
       "file": "/portfolio/9653d5524b2f405c8c60.png",
       "thumb": "/portfolio/9653d5524b2f405c8c60-thumb.png",
-      "createdAt": "2026-12-18T17:12:55.552Z",
+      "createdAt": "2026-12-18T17:12:55.552Z"
+    },
+    {
+      "id": "dbc71e2aa60149088c70",
+      "title": "Mount Aso · The Restless Earth",
+      "titleZh": "大地未眠 · 阿苏火山",
+      "caption": "A solitary red warning beacon stands against the ash-gray wilderness of Mount Aso. Beyond it, clouds drift across the barren volcanic ridges, blurring the boundary between earth and sky. Amid the apparent stillness lies a reminder that the land beneath our feet is never truly at rest.",
+      "captionZh": "灰白色的火山荒原之上，一盏红色警示灯静静伫立。低垂的云雾掠过裸露的山脊，模糊了大地与天空的界限。看似沉寂的天地之间，仍潜藏着地球从未停歇的力量。",
+      "location": "Mount Aso, Kumamoto, Japan",
+      "date": "2025-10",
+      "tags": [
+        "travel",
+        "landscape",
+        "volcano",
+        "geology",
+        "wilderness",
+        "minimalism",
+        "japan"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/dbc71e2aa60149088c70.png",
+      "thumb": "/portfolio/dbc71e2aa60149088c70-thumb.png",
+      "createdAt": "2026-12-18T17:17:43.812Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
