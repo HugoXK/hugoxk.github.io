@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T16:55:34.152Z",
+  "updatedAt": "2026-12-18T16:59:02.260Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -251,7 +251,29 @@
       "height": 1254,
       "file": "/portfolio/3962c881493e437e9e7a.png",
       "thumb": "/portfolio/3962c881493e437e9e7a-thumb.png",
-      "createdAt": "2026-12-18T16:55:34.152Z",
+      "createdAt": "2026-12-18T16:55:34.152Z"
+    },
+    {
+      "id": "3685de5e6cd34593bea6",
+      "title": "Yala · Where the Wild Meets the Ocean",
+      "titleZh": "荒野与海的交界 · 雅拉",
+      "caption": "Along the untamed shores of Yala, the Indian Ocean breaks against ancient rocks, while the wind traces delicate patterns across the golden sand. A solitary trail of footprints marks a fleeting human passage through a landscape shaped by wind and tide.",
+      "captionZh": "雅拉的荒野海岸，印度洋的浪潮拍打着礁石，海风在沙丘上刻下细密的纹路。一串渐行渐远的足迹，是旅人在这片由风与潮汐塑造的天地间，留下的短暂印记。",
+      "location": "Yala, Sri Lanka",
+      "date": "2026-10",
+      "tags": [
+        "travel",
+        "landscape",
+        "seascape",
+        "wilderness",
+        "indian-ocean",
+        "sri-lanka"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/3685de5e6cd34593bea6.png",
+      "thumb": "/portfolio/3685de5e6cd34593bea6-thumb.png",
+      "createdAt": "2026-12-18T16:59:02.260Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
