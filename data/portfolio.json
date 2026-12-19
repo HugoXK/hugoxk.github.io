@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:24:33.702Z",
+  "updatedAt": "2026-12-19T06:26:48.607Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -453,7 +453,30 @@
       "height": 941,
       "file": "/portfolio/0aa3a2f4b7e0473a965e.png",
       "thumb": "/portfolio/0aa3a2f4b7e0473a965e-thumb.png",
-      "createdAt": "2026-12-19T06:24:33.702Z",
+      "createdAt": "2026-12-19T06:24:33.702Z"
+    },
+    {
+      "id": "04dbc4d8202d46958fc7",
+      "title": "The Living Gardens of the Great Barrier Reef",
+      "titleZh": "深蓝之下的生命花园 · 大堡礁",
+      "caption": "Beneath the waters off Queensland, intricate coral formations create a living mosaic of extraordinary complexity. In this quiet underwater garden, countless tiny organisms build one of the most remarkable ecosystems on Earth.",
+      "captionZh": "昆士兰外海的水面之下，形态各异的珊瑚交织成一座繁复的生命花园。无数微小生灵以缓慢而持久的方式，共同构筑着地球上最令人惊叹的海洋生态景观之一。",
+      "location": "Great Barrier Reef, Queensland, Australia",
+      "date": "2025-02",
+      "tags": [
+        "travel",
+        "snorkeling",
+        "underwater",
+        "coral-reef",
+        "biodiversity",
+        "unesco",
+        "australia"
+      ],
+      "width": 1672,
+      "height": 941,
+      "file": "/portfolio/04dbc4d8202d46958fc7.png",
+      "thumb": "/portfolio/04dbc4d8202d46958fc7-thumb.png",
+      "createdAt": "2026-12-19T06:26:48.607Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
