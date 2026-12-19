@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:23:24.660Z",
+  "updatedAt": "2026-12-19T06:24:33.702Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -430,7 +430,30 @@
       "height": 941,
       "file": "/portfolio/d119cfcf4d5e4285997c.png",
       "thumb": "/portfolio/d119cfcf4d5e4285997c-thumb.png",
-      "createdAt": "2026-12-19T06:23:24.660Z",
+      "createdAt": "2026-12-19T06:23:24.660Z"
+    },
+    {
+      "id": "0aa3a2f4b7e0473a965e",
+      "title": "Ephesus · Echoes of the Roman World",
+      "titleZh": "帝国遗响 · 塞尔苏斯图书馆",
+      "caption": "Among the weathered ruins of ancient Ephesus, the Library of Celsus preserves the architectural grandeur of the Roman world. Beneath the Anatolian sky, its enduring columns recall an age when knowledge, art and ambition converged in one of antiquity's great cities.",
+      "captionZh": "以弗所古城的残垣断柱之间，塞尔苏斯图书馆依然保留着古罗马建筑的壮丽轮廓。安纳托利亚的晴空之下，历经沧桑的石柱静默矗立，诉说着昔日帝国对知识、艺术与永恒的追求。",
+      "location": "Ephesus, Selçuk, Turkey",
+      "date": "2026-02",
+      "tags": [
+        "travel",
+        "architecture",
+        "archaeology",
+        "roman",
+        "library",
+        "unesco",
+        "turkey"
+      ],
+      "width": 1672,
+      "height": 941,
+      "file": "/portfolio/0aa3a2f4b7e0473a965e.png",
+      "thumb": "/portfolio/0aa3a2f4b7e0473a965e-thumb.png",
+      "createdAt": "2026-12-19T06:24:33.702Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
