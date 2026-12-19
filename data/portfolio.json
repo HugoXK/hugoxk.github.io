@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:26:48.607Z",
+  "updatedAt": "2026-12-19T06:30:53.665Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -476,7 +476,29 @@
       "height": 941,
       "file": "/portfolio/04dbc4d8202d46958fc7.png",
       "thumb": "/portfolio/04dbc4d8202d46958fc7-thumb.png",
-      "createdAt": "2026-12-19T06:26:48.607Z",
+      "createdAt": "2026-12-19T06:26:48.607Z"
+    },
+    {
+      "id": "a7be8245dbc9403e8066",
+      "title": "A Window into the Blue",
+      "titleZh": "蔚蓝之窗 · 大堡礁",
+      "caption": "Beyond the observation window, schools of tropical fish drift through the turquoise waters of the Great Barrier Reef. Framed by the darkness within, the underwater world unfolds like a living canvas, revealing a rhythm of life rarely seen from the surface.",
+      "captionZh": "透过一扇海底之窗，热带鱼群自在游弋于大堡礁的碧蓝水域。幽暗的窗框之外，一个鲜活而陌生的世界徐徐展开，呈现着海面之下不为人知的生命律动。",
+      "location": "Cairns, Queensland, Australia",
+      "date": "2025-02",
+      "tags": [
+        "travel",
+        "underwater",
+        "marine-life",
+        "great-barrier-reef",
+        "ocean",
+        "australia"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "file": "/portfolio/a7be8245dbc9403e8066.png",
+      "thumb": "/portfolio/a7be8245dbc9403e8066-thumb.png",
+      "createdAt": "2026-12-19T06:30:53.665Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
