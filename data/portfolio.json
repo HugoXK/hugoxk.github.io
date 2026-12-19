@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:22:07.044Z",
+  "updatedAt": "2026-12-19T06:23:24.660Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -408,7 +408,29 @@
       "height": 934,
       "file": "/portfolio/8a2aba43aac246269909.png",
       "thumb": "/portfolio/8a2aba43aac246269909-thumb.png",
-      "createdAt": "2026-12-19T06:22:07.044Z",
+      "createdAt": "2026-12-19T06:22:07.044Z"
+    },
+    {
+      "id": "d119cfcf4d5e4285997c",
+      "title": "Istanbul · Twilight Between Continents",
+      "titleZh": "两洲之间的暮色 · 伊斯坦布尔",
+      "caption": "As the last light fades over the Bosphorus, Istanbul's cityscape comes alive beneath a layered evening sky. Across the waters separating Europe and Asia, countless lights trace the contours of a city shaped by the meeting of civilizations.",
+      "captionZh": "暮色渐沉，博斯普鲁斯海峡两岸的灯火次第亮起。欧亚大陆隔水相望，万千光影沿着城市的轮廓铺展，映照着这座跨越两洲、交汇古今的城市。",
+      "location": "Istanbul, Turkey",
+      "date": "2026-02",
+      "tags": [
+        "travel",
+        "cityscape",
+        "twilight",
+        "bosphorus",
+        "nightscape",
+        "turkey"
+      ],
+      "width": 1672,
+      "height": 941,
+      "file": "/portfolio/d119cfcf4d5e4285997c.png",
+      "thumb": "/portfolio/d119cfcf4d5e4285997c-thumb.png",
+      "createdAt": "2026-12-19T06:23:24.660Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
