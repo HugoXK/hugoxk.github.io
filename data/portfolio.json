@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:17:43.812Z",
+  "updatedAt": "2026-12-19T06:22:07.044Z",
   "items": [
     {
       "id": "1ed2638247494c5fb996",
@@ -385,7 +385,30 @@
       "height": 1086,
       "file": "/portfolio/dbc71e2aa60149088c70.png",
       "thumb": "/portfolio/dbc71e2aa60149088c70-thumb.png",
-      "createdAt": "2026-12-18T17:17:43.812Z",
+      "createdAt": "2026-12-18T17:17:43.812Z"
+    },
+    {
+      "id": "8a2aba43aac246269909",
+      "title": "Cappadocia · A Landscape Beyond Time",
+      "titleZh": "时间之外的荒原 · 卡帕多西亚",
+      "caption": "The fading sunlight sweeps across Cappadocia's sculpted valleys, illuminating volcanic rock formations while the ravines below descend into shadow. Shaped by erosion and the passage of ages, this extraordinary landscape seems to belong to another world.",
+      "captionZh": "夕阳掠过卡帕多西亚的沟壑与岩柱，为苍凉的火山地貌镀上一层暖光，而幽深的峡谷渐渐隐入阴影。风雨与漫长岁月雕刻出的安纳托利亚荒原，仿佛一处遗落在时间之外的世界。",
+      "location": "Cappadocia, Turkey",
+      "date": "2026-02",
+      "tags": [
+        "travel",
+        "landscape",
+        "geology",
+        "golden-hour",
+        "wilderness",
+        "unesco",
+        "turkey"
+      ],
+      "width": 1684,
+      "height": 934,
+      "file": "/portfolio/8a2aba43aac246269909.png",
+      "thumb": "/portfolio/8a2aba43aac246269909-thumb.png",
+      "createdAt": "2026-12-19T06:22:07.044Z",
       "uploadedBy": "ke.xu@zju.edu.cn"
     }
   ]
